@@ -46,9 +46,9 @@ Implement the core classes.
 
 ### Tasks
 
-- [ ] Block class
-- [ ] Blockchain class
-- [ ] Transaction model
+- [x] Block class
+- [x] Blockchain class
+- [x] Transaction model
 - [ ] Genesis block
 - [ ] Pending transaction pool
 

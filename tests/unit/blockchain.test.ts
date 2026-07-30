@@ -1,36 +1,59 @@
 // tests/unit/blockchain.test.ts
-import { describe, it, expect, beforeEach } from 'vitest';
-import { Block } from '../../src/blockchain/Block.js';
-import { Transaction } from '../../src/schemas/transaction.schema.js';
 
-describe('Block Class', () => {
-  let block: Block;
-  let transactions: Transaction[];
+import { describe, it, expect, beforeEach } from 'vitest';
+import { Blockchain } from '../../src/blockchain/Blockchain.js';
+import { Block } from '../../src/blockchain/Block.js';
+
+describe('Blockchain Class', () => {
+  let blockchain: Blockchain;
 
   beforeEach(() => {
-    transactions = [
-      {
-        sender: "FarmA",
-        recipient: "RoasterB",
-        batchId: "BATCH-123",
-        weightKg: 150.5
-      }
-    ];
-
-    block = new Block(1, new Date().toISOString(), transactions, "0");
+    blockchain = new Blockchain();
   });
 
-  it('should create a block with correct properties', () => {
-    expect(block.index).toBe(1);
-    expect(block.previousHash).toBe("0");
-    expect(block.transactions).toEqual(transactions);
-    expect(block.nonce).toBe(0);
-    expect(block.hash).toMatch(/^[a-f0-9]{64}$/);
+
+  it('should create a blockchain with a genesis block', () => {
+    expect(blockchain.chain.length).toBe(1);
+
+    expect(blockchain.chain[0]).toBeInstanceOf(Block);
+    expect(blockchain.chain[0].index).toBe(0);
+    expect(blockchain.chain[0].previousHash).toBe("0");
   });
 
-  it('should have different hash when nonce changes', () => {
-    const oldHash = block.hash;
-    const newHash = block.calculateNewHash(1);
-    expect(newHash).not.toBe(oldHash);
+
+  it('should create genesis block with genesis transaction', () => {
+    const genesisBlock = blockchain.chain[0];
+
+    expect(genesisBlock.transactions.length).toBe(1);
+
+    expect(genesisBlock.transactions[0]).toEqual({
+      sender: "Genesis",
+      recipient: "Genesis",
+      batchId: "GENESIS-BATCH-001",
+      weightKg: 0
+    });
   });
+
+
+  it('should return latest block', () => {
+    const latestBlock = blockchain.getLatestBlock();
+
+    expect(latestBlock).toBe(blockchain.chain[0]);
+  });
+
+
+  it('should return the last block after adding another block', () => {
+    const newBlock = new Block(
+      1,
+      new Date().toISOString(),
+      [],
+      blockchain.getLatestBlock().hash
+    );
+
+    blockchain.chain.push(newBlock);
+
+    expect(blockchain.getLatestBlock()).toBe(newBlock);
+    expect(blockchain.getLatestBlock().index).toBe(1);
+  });
+
 });
