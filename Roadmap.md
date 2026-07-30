@@ -49,8 +49,8 @@ Implement the core classes.
 - [x] Block class
 - [x] Blockchain class
 - [x] Transaction model
-- [ ] Genesis block
-- [ ] Pending transaction pool
+- [x] Genesis block
+- [x] Pending transaction pool
 
 ### Deliverables
 
@@ -70,15 +70,15 @@ Write failing tests before implementation.
 
 ### Unit Tests
 
-- [ ] Same input → same hash
-- [ ] Different input → different hash
-- [ ] Hash is SHA-256
-- [ ] Hash length is 64 characters
+- [x] Same input → same hash
+- [x] Different input → different hash
+- [x] Hash is SHA-256
+- [x] Hash length is 64 characters
 
 ### Implementation
 
-- [ ] Create hash utility
-- [ ] Use Node.js crypto module
+- [x] Create hash utility
+- [x] Use Node.js crypto module
 
 ---
 
@@ -90,10 +90,10 @@ Write mining tests before coding.
 
 ### Unit Tests
 
-- [ ] Finds valid nonce
-- [ ] Hash begins with required zeros
-- [ ] Nonce increases correctly
-- [ ] Block hash updates after mining
+- [x] Finds valid nonce
+- [x] Hash begins with required zeros
+- [x] Nonce increases correctly
+- [x] Block hash updates after mining
 
 ### Implementation
 
@@ -118,12 +118,12 @@ Complete blockchain behavior.
 
 ### Tasks
 
-- [ ] Add transaction
-- [ ] Mine pending transactions
-- [ ] Clear pending pool
-- [ ] Link blocks
-- [ ] Store previous hash
-- [ ] Calculate block hash
+- [x] Add transaction
+- [x] Mine pending transactions
+- [x] Clear pending pool
+- [x] Link blocks
+- [x] Store previous hash
+- [x] Calculate block hash
 
 ---
 
