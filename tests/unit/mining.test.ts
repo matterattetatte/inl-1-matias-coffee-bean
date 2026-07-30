@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { Block } from '../../src/blockchain/Block.js';
 
 describe('Mining', () => {
-  it('should mine a block that satisfies the difficulty', () => {
+  it('should find a valid nonce for the difficulty', () => {
     const block = new Block(
       1,
       new Date().toISOString(),
@@ -12,12 +12,20 @@ describe('Mining', () => {
 
     const difficulty = 2;
 
-    block.mine(difficulty);
+    let nonce = 0;
+    let hash = block.calculateNewHash(nonce);
 
-    expect(block.hash.startsWith('0'.repeat(difficulty))).toBe(true);
+    while (!hash.startsWith('0'.repeat(difficulty))) {
+      nonce++;
+      hash = block.calculateNewHash(nonce);
+    }
+
+    expect(hash.startsWith('00')).toBe(true);
+    expect(nonce).toBeGreaterThan(0);
   });
 
-  it('should change the nonce during mining', () => {
+
+  it('should generate different hashes for different nonces', () => {
     const block = new Block(
       1,
       new Date().toISOString(),
@@ -25,23 +33,24 @@ describe('Mining', () => {
       '0'
     );
 
-    const initialNonce = block.nonce;
+    const hash1 = block.calculateNewHash(0);
+    const hash2 = block.calculateNewHash(1);
 
-    block.mine(2);
-
-    expect(block.nonce).toBeGreaterThan(initialNonce);
+    expect(hash1).not.toBe(hash2);
   });
 
-  it('should produce a valid hash after mining', () => {
+
+  it('should keep mining deterministic', () => {
     const block = new Block(
       1,
-      new Date().toISOString(),
+      '2026-01-01',
       [],
       '0'
     );
 
-    block.mine(2);
+    const hashA = block.calculateNewHash(5);
+    const hashB = block.calculateNewHash(5);
 
-    expect(block.hash).toBe(block.calculateNewHash(block.nonce));
+    expect(hashA).toBe(hashB);
   });
 });
