@@ -1,0 +1,117 @@
+{
+  "openapi.json": {
+    "mtime": 1785409363.0201433,
+    "ast_hash": "68689712e7e6e14299cb5cefd8e8e737",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1785409744.7915547,
+    "ast_hash": "ad362b6e84d39229f0f5886f37cfaf56",
+    "semantic_hash": ""
+  },
+  "src/api/index.ts": {
+    "mtime": 1785409995.064954,
+    "ast_hash": "2d83a551518e9528a9823d7061d6d6e2",
+    "semantic_hash": ""
+  },
+  "src/app.ts": {
+    "mtime": 1785410041.0119865,
+    "ast_hash": "35b61d8e9d0d84d95a26dc288228dc64",
+    "semantic_hash": ""
+  },
+  "src/blockchain/Block.ts": {
+    "mtime": 1785407726.2603767,
+    "ast_hash": "c621cb014d958fdce30ae3681da0363b",
+    "semantic_hash": ""
+  },
+  "src/blockchain/Blockchain.ts": {
+    "mtime": 1785410802.3119047,
+    "ast_hash": "6409af6c880ffe7a6dbfba496639217a",
+    "semantic_hash": ""
+  },
+  "src/blockchain/hash.ts": {
+    "mtime": 1785407245.1474328,
+    "ast_hash": "4a5bbf4d1d2f19d9a6f38fb651674b10",
+    "semantic_hash": ""
+  },
+  "src/blockchain/mining.ts": {
+    "mtime": 1785411170.2132134,
+    "ast_hash": "dd049ad36b1184771add6a041ee3ed41",
+    "semantic_hash": ""
+  },
+  "src/config/difficulty.ts": {
+    "mtime": 1785408959.8612905,
+    "ast_hash": "92b80e57a2c5f8b78e13e6bbd8cbf37a",
+    "semantic_hash": ""
+  },
+  "src/middleware/validate.ts": {
+    "mtime": 1785409482.2274935,
+    "ast_hash": "0f8aa65a8258148de3699a721229dafb",
+    "semantic_hash": ""
+  },
+  "src/openapi/generate.ts": {
+    "mtime": 1785409279.2604346,
+    "ast_hash": "dc7fe1257f348ad62a57b1edf7259a31",
+    "semantic_hash": ""
+  },
+  "src/routes/blockchain.routes.ts": {
+    "mtime": 1785409032.3215537,
+    "ast_hash": "8d88f14bbc124b42d515c9ba1fe137be",
+    "semantic_hash": ""
+  },
+  "src/schemas/transaction.schema.ts": {
+    "mtime": 1785409347.8098679,
+    "ast_hash": "2b4b589af289d641df64452a5322532f",
+    "semantic_hash": ""
+  },
+  "src/server.ts": {
+    "mtime": 1785408440.576207,
+    "ast_hash": "96b0564909359b52bb6a7d8ac19aece6",
+    "semantic_hash": ""
+  },
+  "tests/integration/api.test.ts": {
+    "mtime": 1785410116.383362,
+    "ast_hash": "6d6d45f18dbfbe918173dbfa2fe35e71",
+    "semantic_hash": ""
+  },
+  "tests/unit/blockchain.test.ts": {
+    "mtime": 1785407956.360706,
+    "ast_hash": "d247a493a98fd6f90b95bdfe633123ab",
+    "semantic_hash": ""
+  },
+  "tests/unit/hash.test.ts": {
+    "mtime": 1785407329.7240012,
+    "ast_hash": "973b6ff63363de5f8bca8e5fcaf2a8a6",
+    "semantic_hash": ""
+  },
+  "tests/unit/mining.test.ts": {
+    "mtime": 1785411183.786574,
+    "ast_hash": "1d700c6e23cfe4230f8ba138bb0c4f5e",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1785406884.2993464,
+    "ast_hash": "f5f5cdd0d4dabee6f78c4ed01ad61530",
+    "semantic_hash": ""
+  },
+  "vitest.config.ts": {
+    "mtime": 1785411366.9340355,
+    "ast_hash": "4971f394b82fe7e35f32e781ad3f855f",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1785410674.9164047,
+    "ast_hash": "5a2f73020901b8aa8dac5030c8a95955",
+    "semantic_hash": ""
+  },
+  "Requirements.md": {
+    "mtime": 1785310401.7469115,
+    "ast_hash": "41f22c50a741cf01635b4487247fa805",
+    "semantic_hash": ""
+  },
+  "Roadmap.md": {
+    "mtime": 1785411572.0386393,
+    "ast_hash": "d6a371c782741dd3d17c9a832d435052",
+    "semantic_hash": ""
+  }
+}
