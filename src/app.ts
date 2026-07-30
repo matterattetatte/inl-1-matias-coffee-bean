@@ -1,15 +1,18 @@
 import express, { Express, Request, Response, NextFunction } from 'express';
-import cors from 'cors'; // 👈 Import cors
+import cors from 'cors';
 import blockchainRouter from './routes/blockchain.routes.js';
 import { apiReference } from '@scalar/express-api-reference';
 import fs from 'fs';
 import path from 'path';
+import { resetBlockchain } from './api/index.js';
 
 export function createApp(): Express {
   const app = express();
 
+  resetBlockchain()
+
   // Middleware
-  app.use(cors()); // 👈 Enable CORS for all routes & origins during local dev/tests
+  app.use(cors());
   app.use(express.json());
 
   // 1. Serve openapi.json route
