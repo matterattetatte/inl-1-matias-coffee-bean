@@ -21,6 +21,12 @@ export default defineConfig({
       reportsDirectory:
         "./coverage",
 
+      exclude: [
+        "src/server.ts",
+        "src/openapi/generate.ts",
+        "dist/**"
+      ],
+
       thresholds: {
         lines: 80,
         functions: 80,

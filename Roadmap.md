@@ -266,11 +266,11 @@ npm run coverage
 
 ## VG Requirements
 
-- [ ] Middleware validation
-- [ ] Environment variables
-- [ ] Difficulty = 1 during tests
-- [ ] 80%+ coverage
-- [ ] Well-written README
+- [x] Middleware validation
+- [x] Environment variables
+- [x] Difficulty = 1 during tests
+- [x] 80%+ coverage
+- [x] Well-written README
 
 ---
 
