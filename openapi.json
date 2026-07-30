@@ -1,0 +1,193 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "CoffeeChain Ledger API",
+    "version": "1.0.0",
+    "description": "Fair Trade coffee blockchain ledger API with Proof-of-Work"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000"
+    }
+  ],
+  "components": {
+    "schemas": {
+      "Transaction": {
+        "type": "object",
+        "properties": {
+          "sender": {
+            "type": "string",
+            "minLength": 1,
+            "example": "Coffee Farm A"
+          },
+          "recipient": {
+            "type": "string",
+            "minLength": 1,
+            "example": "Roastery B"
+          },
+          "batchId": {
+            "type": "string",
+            "minLength": 1,
+            "example": "BATCH-XYZ-123"
+          },
+          "weightKg": {
+            "type": "number",
+            "minimum": 0,
+            "exclusiveMinimum": true,
+            "example": 250
+          }
+        },
+        "required": [
+          "sender",
+          "recipient",
+          "batchId",
+          "weightKg"
+        ]
+      },
+      "Block": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "number",
+            "example": 1
+          },
+          "timestamp": {
+            "type": "string",
+            "example": "2026-06-01T12:00:00.000Z"
+          },
+          "transactions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Transaction"
+            }
+          },
+          "previousHash": {
+            "type": "string",
+            "example": "0abc123..."
+          },
+          "nonce": {
+            "type": "number",
+            "example": 42
+          },
+          "hash": {
+            "type": "string",
+            "example": "0000abc123..."
+          }
+        },
+        "required": [
+          "index",
+          "timestamp",
+          "transactions",
+          "previousHash",
+          "nonce",
+          "hash"
+        ]
+      }
+    },
+    "parameters": {}
+  },
+  "paths": {
+    "/api/blockchain": {
+      "get": {
+        "summary": "Return complete blockchain",
+        "responses": {
+          "200": {
+            "description": "Complete blockchain chain object",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "chain": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Block"
+                      }
+                    },
+                    "length": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "chain",
+                    "length"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/transactions": {
+      "post": {
+        "summary": "Validate request and add pending transaction",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Transaction"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Transaction added successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string"
+                    },
+                    "transaction": {
+                      "$ref": "#/components/schemas/Transaction"
+                    }
+                  },
+                  "required": [
+                    "message",
+                    "transaction"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation failed (Bad Request)"
+          }
+        }
+      }
+    },
+    "/api/mine": {
+      "post": {
+        "summary": "Mine block, append block, return mined block",
+        "responses": {
+          "200": {
+            "description": "Mined block returned successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string"
+                    },
+                    "block": {
+                      "$ref": "#/components/schemas/Block"
+                    }
+                  },
+                  "required": [
+                    "message",
+                    "block"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
