@@ -1,10 +1,15 @@
 // tests/integration/api.test.ts
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, beforeEach } from 'vitest';
 import request from 'supertest';
 import { createApp } from '../../src/app.js';
+import { Express } from 'express';
 
 describe('Blockchain REST API Integration Tests', () => {
-  const app = createApp();
+  let app: Express;
+
+  beforeEach(() => {
+    app = createApp();
+  });
 
   it('GET /api/blockchain should return the chain containing the genesis block', async () => {
     const response = await request(app)
@@ -31,13 +36,12 @@ describe('Blockchain REST API Integration Tests', () => {
       .post('/api/transactions')
       .send(newTransaction)
       .expect('Content-Type', /json/)
-      .expect(201); // Or 200 depending on your exact spec
+      .expect(201);
 
     expect(response.body).toHaveProperty('message');
   });
 
   it('POST /api/mine should mine a new block with pending transactions and append it', async () => {
-    // First, add a transaction to be mined
     await request(app)
       .post('/api/transactions')
       .send({
@@ -48,7 +52,6 @@ describe('Blockchain REST API Integration Tests', () => {
       })
       .expect(201);
 
-    // Trigger mining
     const mineResponse = await request(app)
       .post('/api/mine')
       .expect('Content-Type', /json/)
@@ -58,13 +61,13 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(mineResponse.body.block.index).toBe(1);
     expect(mineResponse.body.block.transactions.length).toBeGreaterThan(0);
 
-    // Verify the blockchain length increased
     const chainResponse = await request(app)
       .get('/api/blockchain')
       .expect(200);
 
     expect(chainResponse.body.chain.length).toBe(2);
   });
+
   it('GET /openapi.json should return the generated OpenAPI specification', async () => {
     const response = await request(app)
       .get('/openapi.json')
@@ -82,5 +85,35 @@ describe('Blockchain REST API Integration Tests', () => {
       .expect(200);
 
     expect(response.text).toContain('scalar');
+  });
+});
+
+describe('Coffee Supply Chain E2E Workflow', () => {
+  let app: Express;
+
+  beforeEach(() => {
+    app = createApp();
+  });
+
+  const shipments = [
+    { sender: 'Farm Alpha', recipient: 'Processor Beta', batchId: 'BATCH-001', weightKg: 100 },
+    { sender: 'Processor Beta', recipient: 'Roastery Gamma', batchId: 'BATCH-001', weightKg: 95 },
+  ];
+
+  it('should execute a full cycle of tracking, mining, and auditing a coffee shipment', async () => {
+    const initialChain = await request(app).get('/api/blockchain').expect(200);
+    expect(initialChain.body.chain.length).toBe(1);
+
+    for (const tx of shipments) {
+      await request(app).post('/api/transactions').send(tx).expect(201);
+    }
+
+    const mineRes = await request(app).post('/api/mine').expect(200);
+    expect(mineRes.body.block.index).toBe(1);
+    expect(mineRes.body.block.transactions.length).toBe(shipments.length);
+
+    const finalChain = await request(app).get('/api/blockchain').expect(200);
+    expect(finalChain.body.chain.length).toBe(2);
+    expect(finalChain.body.chain[1].previousHash).toBe(finalChain.body.chain[0].hash);
   });
 });
