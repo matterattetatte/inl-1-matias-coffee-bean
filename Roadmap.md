@@ -16,14 +16,14 @@ The roadmap is organized into milestones following a logical development order, 
 
 ## Goals
 
-- [ ] Initialize Git repository
-- [ ] Create GitHub repository
-- [ ] Configure Node.js project
-- [ ] Install Express
-- [ ] Install Vitest
-- [ ] Install Supertest
-- [ ] Configure npm scripts
-- [ ] Create project folder structure
+- [x] Initialize Git repository
+- [x] Create GitHub repository
+- [x] Configure Node.js project
+- [x] Install Express
+- [x] Install Vitest
+- [x] Install Supertest
+- [x] Configure npm scripts
+- [x] Create project folder structure
 
 ### Deliverables
 

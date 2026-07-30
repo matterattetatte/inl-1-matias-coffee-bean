@@ -8,12 +8,13 @@
     "dev": "tsx watch src/server.ts",
     "start": "node dist/server.js",
     "build": "tsc",
+    "check": "tsc --noEmit",
     "test": "vitest",
     "test:run": "vitest run",
     "test:watch": "vitest --watch",
     "coverage": "vitest run --coverage",
     "openapi": "tsx src/openapi/generate.ts",
-    "check": "tsc --noEmit"
+    "lint": "tsc --noEmit"
   },
   "keywords": [
     "blockchain",
@@ -21,6 +22,7 @@
     "typescript",
     "vitest",
     "proof-of-work",
+    "fair-trade",
     "coffee"
   ],
   "author": "",
@@ -41,10 +43,5 @@
     "tsx": "^4.19.0",
     "typescript": "^5.5.4",
     "vitest": "^2.0.5"
-  },
-  "allowScripts": {
-    "@scarf/scarf@1.4.0": true,
-    "esbuild@0.28.1": true,
-    "esbuild@0.21.5": true
   }
 }
