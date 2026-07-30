@@ -65,4 +65,22 @@ describe('Blockchain REST API Integration Tests', () => {
 
     expect(chainResponse.body.chain.length).toBe(2);
   });
+  it('GET /openapi.json should return the generated OpenAPI specification', async () => {
+    const response = await request(app)
+      .get('/openapi.json')
+      .expect('Content-Type', /json/)
+      .expect(200);
+
+    expect(response.body).toHaveProperty('openapi');
+    expect(response.body).toHaveProperty('info');
+    expect(response.body.info.title).toBe('CoffeeChain Ledger API');
+  });
+
+  it('GET /reference should serve the Scalar API reference UI', async () => {
+    const response = await request(app)
+      .get('/reference')
+      .expect(200);
+
+    expect(response.text).toContain('scalar');
+  });
 });
