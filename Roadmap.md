@@ -131,22 +131,22 @@ Complete blockchain behavior.
 
 ## GET `/blockchain`
 
-- [ ] Return complete blockchain
+- [x] Return complete blockchain
 
 ---
 
 ## POST `/transactions`
 
-- [ ] Validate request
-- [ ] Add pending transaction
+- [x] Validate request
+- [x] Add pending transaction
 
 ---
 
 ## POST `/mine`
 
-- [ ] Mine block
-- [ ] Append block
-- [ ] Return mined block
+- [x] Mine block
+- [x] Append block
+- [x] Return mined block
 
 ---
 
@@ -158,10 +158,10 @@ Reject invalid requests.
 
 ### Validate
 
-- [ ] sender
-- [ ] recipient
-- [ ] batchId
-- [ ] weightKg
+- [x] sender
+- [x] recipient
+- [x] batchId
+- [x] weightKg
 
 Return:
 
@@ -179,12 +179,12 @@ Using **Supertest**
 
 ### Test Cases
 
-- [ ] GET /blockchain
-- [ ] POST /transactions
-- [ ] Reject invalid transaction
-- [ ] POST /mine
-- [ ] Pending transactions cleared
-- [ ] New block added
+- [x] GET /blockchain
+- [x] POST /transactions
+- [x] Reject invalid transaction
+- [x] POST /mine
+- [x] Pending transactions cleared
+- [x] New block added
 
 ---
 
@@ -206,8 +206,8 @@ DIFFICULTY=1
 
 ### Goals
 
-- [ ] Fast test execution
-- [ ] Real Proof-of-Work in production
+- [x] Fast test execution
+- [x] Real Proof-of-Work in production
 
 ---
 
@@ -231,12 +231,12 @@ npm run coverage
 
 ## README
 
-- [ ] Installation
-- [ ] API examples
-- [ ] Architecture
-- [ ] TDD explanation
-- [ ] Commit history
-- [ ] Three Red → Green commit links
+- [x] Installation
+- [x] API examples
+- [x] Architecture
+- [x] TDD explanation
+- [x] Commit history
+- [x] Three Red → Green commit links
 
 ---
 
@@ -244,23 +244,23 @@ npm run coverage
 
 ## Core Requirements
 
-- [ ] Express API
-- [ ] Blockchain implementation
-- [ ] SHA-256 hashing
-- [ ] Proof-of-Work
-- [ ] Pending transactions
-- [ ] Mining endpoint
-- [ ] Blockchain endpoint
-- [ ] Transaction endpoint
+- [x] Express API
+- [x] Blockchain implementation
+- [x] SHA-256 hashing
+- [x] Proof-of-Work
+- [x] Pending transactions
+- [x] Mining endpoint
+- [x] Blockchain endpoint
+- [x] Transaction endpoint
 
 ---
 
 ## Testing
 
-- [ ] Hash tests
-- [ ] Mining tests
-- [ ] Integration tests
-- [ ] TDD commit history
+- [x] Hash tests
+- [x] Mining tests
+- [x] Integration tests
+- [x] TDD commit history
 
 ---
 

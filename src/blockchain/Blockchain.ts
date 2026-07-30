@@ -1,7 +1,7 @@
 // src/blockchain/Blockchain.ts
 import { Block } from './Block.js';
 import { Transaction } from '../schemas/transaction.schema.js';
-import { getDifficulty } from '../config/difficulty.js';
+import { mineBlock } from './mining.js';
 
 export class Blockchain {
   public chain: Block[];
@@ -39,17 +39,11 @@ export class Blockchain {
     const previousHash = latestBlock.hash;
 
     const block = new Block(index, timestamp, blockTransactions, previousHash);
-    const difficulty = getDifficulty();
+    
+    // Delegate PoW execution to mining.ts utility
+    const { nonce } = mineBlock(block);
 
-    let nonce = 0;
-    let hash = block.calculateNewHash(nonce);
-
-    while (!hash.startsWith('0'.repeat(difficulty))) {
-      nonce++;
-      hash = block.calculateNewHash(nonce);
-    }
-
-    // Create the final mined block with the correct nonce & hash
+    // Create the final mined block with the resolved nonce
     const minedBlock = new Block(index, timestamp, blockTransactions, previousHash, nonce);
     
     this.chain.push(minedBlock);
