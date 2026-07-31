@@ -11,9 +11,9 @@ describe('Blockchain REST API Integration Tests', () => {
     app = createApp();
   });
 
-  it('GET /api/blockchain should return the chain containing the genesis block', async () => {
+  it('GET /blockchain should return the chain containing the genesis block', async () => {
     const response = await request(app)
-      .get('/api/blockchain')
+      .get('/blockchain')
       .expect('Content-Type', /json/)
       .expect(200);
 
@@ -24,7 +24,7 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(response.body.chain[0].previousHash).toBe('0');
   });
 
-  it('POST /api/transactions should validate and add a pending transaction', async () => {
+  it('POST /transactions should validate and add a pending transaction', async () => {
     const newTransaction = {
       sender: 'Coffee Farm A',
       recipient: 'Roastery B',
@@ -33,7 +33,7 @@ describe('Blockchain REST API Integration Tests', () => {
     };
 
     const response = await request(app)
-      .post('/api/transactions')
+      .post('/transactions')
       .send(newTransaction)
       .expect('Content-Type', /json/)
       .expect(201);
@@ -41,9 +41,9 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(response.body).toHaveProperty('message');
   });
 
-  it('POST /api/transactions should reject a transaction missing batchId', async () => {
+  it('POST /transactions should reject a transaction missing batchId', async () => {
     const response = await request(app)
-      .post('/api/transactions')
+      .post('/transactions')
       .send({
         sender: 'Coffee Farm A',
         recipient: 'Roastery B',
@@ -55,9 +55,9 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(response.body).toHaveProperty('error');
   });
 
-  it('POST /api/transactions should reject a transaction with zero weightKg', async () => {
+  it('POST /transactions should reject a transaction with zero weightKg', async () => {
     const response = await request(app)
-      .post('/api/transactions')
+      .post('/transactions')
       .send({
         sender: 'Coffee Farm A',
         recipient: 'Roastery B',
@@ -70,9 +70,9 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(response.body).toHaveProperty('error');
   });
 
-  it('POST /api/mine should mine a new block with pending transactions and append it', async () => {
+  it('POST /mine should mine a new block with pending transactions and append it', async () => {
     await request(app)
-      .post('/api/transactions')
+      .post('/transactions')
       .send({
         sender: 'Farm Cooperative',
         recipient: 'Exporter Inc',
@@ -82,7 +82,7 @@ describe('Blockchain REST API Integration Tests', () => {
       .expect(201);
 
     const mineResponse = await request(app)
-      .post('/api/mine')
+      .post('/mine')
       .expect('Content-Type', /json/)
       .expect(200);
 
@@ -91,7 +91,7 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(mineResponse.body.block.transactions.length).toBeGreaterThan(0);
 
     const chainResponse = await request(app)
-      .get('/api/blockchain')
+      .get('/blockchain')
       .expect(200);
 
     expect(chainResponse.body.chain.length).toBe(2);
@@ -130,18 +130,18 @@ describe('Coffee Supply Chain E2E Workflow', () => {
   ];
 
   it('should execute a full cycle of tracking, mining, and auditing a coffee shipment', async () => {
-    const initialChain = await request(app).get('/api/blockchain').expect(200);
+    const initialChain = await request(app).get('/blockchain').expect(200);
     expect(initialChain.body.chain.length).toBe(1);
 
     for (const tx of shipments) {
-      await request(app).post('/api/transactions').send(tx).expect(201);
+      await request(app).post('/transactions').send(tx).expect(201);
     }
 
-    const mineRes = await request(app).post('/api/mine').expect(200);
+    const mineRes = await request(app)      .post('/mine').expect(200);
     expect(mineRes.body.block.index).toBe(1);
     expect(mineRes.body.block.transactions.length).toBe(shipments.length);
 
-    const finalChain = await request(app).get('/api/blockchain').expect(200);
+    const finalChain = await request(app).get('/blockchain').expect(200);
     expect(finalChain.body.chain.length).toBe(2);
     expect(finalChain.body.chain[1].previousHash).toBe(finalChain.body.chain[0].hash);
   });

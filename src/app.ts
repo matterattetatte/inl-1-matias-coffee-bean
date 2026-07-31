@@ -38,7 +38,7 @@ export function createApp(): Express {
   );
 
   // API Routes
-  app.use('/api', blockchainRouter);
+  app.use(blockchainRouter);
 
   // Health check
   app.get('/health', (_req: Request, res: Response) => {

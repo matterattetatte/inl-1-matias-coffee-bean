@@ -108,9 +108,9 @@ npm run coverage
 
 | Method | Endpoint | Description |
 | --- | --- | --- |
-| **GET** | `/api/blockchain` | Returns the complete blockchain ledger and length. |
-| **POST** | `/api/transactions` | Validates input payload and adds a pending transaction. |
-| **POST** | `/api/mine` | Mines pending transactions into a new block using Proof-of-Work and appends it. |
+| **GET** | `/blockchain` | Returns the complete blockchain ledger and length. |
+| **POST** | `/transactions` | Validates input payload and adds a pending transaction. |
+| **POST** | `/mine` | Mines pending transactions into a new block using Proof-of-Work and appends it. |
 | **GET** | `/openapi.json` | Serves the raw OpenAPI 3.0 specification. |
 | **GET** | `/reference` | Interactive Scalar API Reference documentation UI. |
 

@@ -87,7 +87,7 @@
     "parameters": {}
   },
   "paths": {
-    "/api/blockchain": {
+    "/blockchain": {
       "get": {
         "summary": "Return complete blockchain",
         "responses": {
@@ -119,7 +119,7 @@
         }
       }
     },
-    "/api/transactions": {
+    "/transactions": {
       "post": {
         "summary": "Validate request and add pending transaction",
         "requestBody": {
@@ -160,7 +160,7 @@
         }
       }
     },
-    "/api/mine": {
+    "/mine": {
       "post": {
         "summary": "Mine block, append block, return mined block",
         "responses": {

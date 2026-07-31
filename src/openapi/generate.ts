@@ -10,10 +10,10 @@ export const registry = new OpenAPIRegistry();
 registry.register('Transaction', TransactionSchema);
 registry.register('Block', BlockSchema);
 
-// 1. GET /api/blockchain (Output schema)
+// 1. GET /blockchain (Output schema)
 registry.registerPath({
   method: 'get',
-  path: '/api/blockchain',
+  path: '/blockchain',
   summary: 'Return complete blockchain',
   responses: {
     200: {
@@ -30,10 +30,10 @@ registry.registerPath({
   },
 });
 
-// 2. POST /api/transactions (Input & Output schemas)
+// 2. POST /transactions (Input & Output schemas)
 registry.registerPath({
   method: 'post',
-  path: '/api/transactions',
+  path: '/transactions',
   summary: 'Validate request and add pending transaction',
   request: {
     body: {
@@ -62,10 +62,10 @@ registry.registerPath({
   },
 });
 
-// 3. POST /api/mine (Output schema)
+// 3. POST /mine (Output schema)
 registry.registerPath({
   method: 'post',
-  path: '/api/mine',
+  path: '/mine',
   summary: 'Mine block, append block, return mined block',
   responses: {
     200: {
