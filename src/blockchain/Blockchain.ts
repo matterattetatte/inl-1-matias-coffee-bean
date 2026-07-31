@@ -27,6 +27,17 @@ export class Blockchain {
     return this.chain[this.chain.length - 1];
   }
 
+  public isChainValid(): boolean {
+    for (let i = 1; i < this.chain.length; i++) {
+      const current = this.chain[i];
+      const previous = this.chain[i - 1];
+
+      if (current.previousHash !== previous.hash) return false;
+      if (current.hash !== current.calculateNewHash(current.nonce)) return false;
+    }
+    return true;
+  }
+
   public addTransaction(transaction: Transaction): void {
     this.pendingTransactions.push(transaction);
   }
@@ -38,14 +49,12 @@ export class Blockchain {
     const timestamp = new Date().toISOString();
     const previousHash = latestBlock.hash;
 
-    const block = new Block(index, timestamp, blockTransactions, previousHash);
-    
     // Delegate PoW execution to mining.ts utility
-    const { nonce } = mineBlock(block);
+    const { nonce } = mineBlock({ index, timestamp, transactions: blockTransactions, previousHash });
 
     // Create the final mined block with the resolved nonce
     const minedBlock = new Block(index, timestamp, blockTransactions, previousHash, nonce);
-    
+
     this.chain.push(minedBlock);
     this.pendingTransactions = [];
 

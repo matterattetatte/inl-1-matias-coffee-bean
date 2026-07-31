@@ -41,6 +41,35 @@ describe('Blockchain REST API Integration Tests', () => {
     expect(response.body).toHaveProperty('message');
   });
 
+  it('POST /api/transactions should reject a transaction missing batchId', async () => {
+    const response = await request(app)
+      .post('/api/transactions')
+      .send({
+        sender: 'Coffee Farm A',
+        recipient: 'Roastery B',
+        weightKg: 250,
+      })
+      .expect('Content-Type', /json/)
+      .expect(400);
+
+    expect(response.body).toHaveProperty('error');
+  });
+
+  it('POST /api/transactions should reject a transaction with zero weightKg', async () => {
+    const response = await request(app)
+      .post('/api/transactions')
+      .send({
+        sender: 'Coffee Farm A',
+        recipient: 'Roastery B',
+        batchId: 'BATCH-XYZ-123',
+        weightKg: 0,
+      })
+      .expect('Content-Type', /json/)
+      .expect(400);
+
+    expect(response.body).toHaveProperty('error');
+  });
+
   it('POST /api/mine should mine a new block with pending transactions and append it', async () => {
     await request(app)
       .post('/api/transactions')

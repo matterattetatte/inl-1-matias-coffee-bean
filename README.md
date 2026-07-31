@@ -120,6 +120,6 @@ npm run coverage
 
 Per assignment requirements, tests were written before production code implementations. Below are highlighted reference commits demonstrating our Red-Green progression:
 
-1. **Hash Utility Tests (Red $\rightarrow$ Green):** [Commit Link Placeholder (#)]
-2. **Proof-of-Work Nonce & Difficulty Tests:** [Commit Link Placeholder (#)]
-3. **API Integration & E2E Workflow Tests:** [Commit Link Placeholder (#)]
+1. **Hash Utility Tests (Red $\rightarrow$ Green):** [Red `72e64c5`](https://github.com/matterattetatte/inl-1-matias-coffee-bean/commit/72e64c5) → [Green `72dc9d1`](https://github.com/matterattetatte/inl-1-matias-coffee-bean/commit/72dc9d1)
+2. **Proof-of-Work Nonce & Difficulty Tests:** [Red `67f0efd`](https://github.com/matterattetatte/inl-1-matias-coffee-bean/commit/67f0efd) → [Green `88520b8`](https://github.com/matterattetatte/inl-1-matias-coffee-bean/commit/88520b8)
+3. **API Integration & E2E Workflow Tests:** [Red `bdb9de5`](https://github.com/matterattetatte/inl-1-matias-coffee-bean/commit/bdb9de5) → [Green `23d713d`](https://github.com/matterattetatte/inl-1-matias-coffee-bean/commit/23d713d)

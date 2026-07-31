@@ -56,4 +56,23 @@ describe('Blockchain Class', () => {
     expect(blockchain.getLatestBlock().index).toBe(1);
   });
 
+  it('should validate a chain of mined blocks', () => {
+    blockchain.addTransaction({ sender: 'A', recipient: 'B', batchId: 'C', weightKg: 10 });
+    blockchain.minePendingTransactions();
+    expect(blockchain.isChainValid()).toBe(true);
+  });
+
+  it('should detect tampering', () => {
+    blockchain.addTransaction({ sender: 'A', recipient: 'B', batchId: 'C', weightKg: 10 });
+    blockchain.minePendingTransactions();
+    blockchain.chain[1].transactions[0].weightKg = 999;
+    expect(blockchain.isChainValid()).toBe(false);
+  });
+
+  it('should clear pending transactions after mining', () => {
+    blockchain.addTransaction({ sender: 'A', recipient: 'B', batchId: 'C', weightKg: 10 });
+    blockchain.minePendingTransactions();
+    expect(blockchain.pendingTransactions.length).toBe(0);
+  });
+
 });

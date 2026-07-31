@@ -4,7 +4,7 @@ export const calculateHash = (
   index: number,
   previousHash: string,
   timestamp: string,
-  transactions: any[],
+  transactions: unknown[],
   nonce: number
 ): string => {
   const data = index + previousHash + timestamp + JSON.stringify(transactions) + nonce;

@@ -215,9 +215,9 @@ DIFFICULTY=1
 
 ## Goals
 
-- [ ] ≥80% code coverage
-- [ ] No failing tests
-- [ ] Clean test output
+- [x] ≥80% code coverage
+- [x] No failing tests
+- [x] Clean test output
 
 Run
 
@@ -278,17 +278,17 @@ npm run coverage
 
 | Milestone | Status |
 |-----------|:------:|
-| Project Setup | ⬜ |
-| Blockchain Models | ⬜ |
-| SHA-256 Hashing | ⬜ |
-| Proof-of-Work | ⬜ |
-| Blockchain Logic | ⬜ |
-| REST API | ⬜ |
-| Validation Middleware | ⬜ |
-| Integration Tests | ⬜ |
-| Environment Variables | ⬜ |
-| Code Coverage | ⬜ |
-| Documentation | ⬜ |
+| Project Setup | ✅ |
+| Blockchain Models | ✅ |
+| SHA-256 Hashing | ✅ |
+| Proof-of-Work | ✅ |
+| Blockchain Logic | ✅ |
+| REST API | ✅ |
+| Validation Middleware | ✅ |
+| Integration Tests | ✅ |
+| Environment Variables | ✅ |
+| Code Coverage | ✅ |
+| Documentation | ✅ |
 | Final Submission | ⬜ |
 
 ---
