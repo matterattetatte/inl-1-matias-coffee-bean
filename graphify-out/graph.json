@@ -554,14 +554,14 @@
       "norm_label": "paths"
     },
     {
-      "label": "/api/blockchain",
+      "label": "/blockchain",
       "file_type": "code",
       "source_file": "openapi.json",
       "source_location": "L90",
       "_origin": "ast",
-      "id": "openapi_paths_api_blockchain",
+      "id": "openapi_paths_blockchain",
       "community": 1,
-      "norm_label": "/api/blockchain"
+      "norm_label": "/blockchain"
     },
     {
       "label": "get",
@@ -569,7 +569,7 @@
       "source_file": "openapi.json",
       "source_location": "L91",
       "_origin": "ast",
-      "id": "openapi_api_blockchain_get",
+      "id": "openapi_blockchain_get",
       "community": 1,
       "norm_label": "get"
     },
@@ -634,14 +634,14 @@
       "norm_label": "application/json"
     },
     {
-      "label": "/api/transactions",
+      "label": "/transactions",
       "file_type": "code",
       "source_file": "openapi.json",
       "source_location": "L122",
       "_origin": "ast",
-      "id": "openapi_paths_api_transactions",
+      "id": "openapi_paths_transactions",
       "community": 1,
-      "norm_label": "/api/transactions"
+      "norm_label": "/transactions"
     },
     {
       "label": "post",
@@ -649,7 +649,7 @@
       "source_file": "openapi.json",
       "source_location": "L123",
       "_origin": "ast",
-      "id": "openapi_api_transactions_post",
+      "id": "openapi_transactions_post",
       "community": 1,
       "norm_label": "post"
     },
@@ -754,14 +754,14 @@
       "norm_label": "description"
     },
     {
-      "label": "/api/mine",
+      "label": "/mine",
       "file_type": "code",
       "source_file": "openapi.json",
       "source_location": "L163",
       "_origin": "ast",
-      "id": "openapi_paths_api_mine",
+      "id": "openapi_paths_mine",
       "community": 1,
-      "norm_label": "/api/mine"
+      "norm_label": "/mine"
     },
     {
       "label": "post",
@@ -769,7 +769,7 @@
       "source_file": "openapi.json",
       "source_location": "L164",
       "_origin": "ast",
-      "id": "openapi_api_mine_post",
+      "id": "openapi_mine_post",
       "community": 1,
       "norm_label": "post"
     },
@@ -1034,20 +1034,10 @@
       "norm_label": "express"
     },
     {
-      "label": "swagger-ui-express",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L36",
-      "_origin": "ast",
-      "id": "package_dependencies_swagger_ui_express",
-      "community": 7,
-      "norm_label": "swagger-ui-express"
-    },
-    {
       "label": "zod",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L37",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "package_dependencies_zod",
       "community": 7,
@@ -1057,7 +1047,7 @@
       "label": "devDependencies",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L39",
+      "source_location": "L38",
       "_origin": "ast",
       "id": "package_devdependencies",
       "community": 11,
@@ -1067,7 +1057,7 @@
       "label": "@types/cors",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L40",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "package_devdependencies_types_cors",
       "community": 11,
@@ -1077,7 +1067,7 @@
       "label": "@types/express",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L41",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "package_devdependencies_types_express",
       "community": 11,
@@ -1087,7 +1077,7 @@
       "label": "@types/node",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L42",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "package_devdependencies_types_node",
       "community": 11,
@@ -1097,7 +1087,7 @@
       "label": "@types/supertest",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L43",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "package_devdependencies_types_supertest",
       "community": 11,
@@ -1107,7 +1097,7 @@
       "label": "@vitest/coverage-v8",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L44",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "package_devdependencies_vitest_coverage_v8",
       "community": 11,
@@ -1117,7 +1107,7 @@
       "label": "supertest",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L45",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "package_devdependencies_supertest",
       "community": 11,
@@ -1127,7 +1117,7 @@
       "label": "tsx",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L46",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "package_devdependencies_tsx",
       "community": 11,
@@ -1137,7 +1127,7 @@
       "label": "typescript",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L47",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "package_devdependencies_typescript",
       "community": 11,
@@ -1147,7 +1137,7 @@
       "label": "vitest",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L48",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "package_devdependencies_vitest",
       "community": 11,
@@ -1294,10 +1284,20 @@
       "norm_label": ".getlatestblock()"
     },
     {
-      "label": ".addTransaction()",
+      "label": ".isChainValid()",
       "file_type": "code",
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L30",
+      "_origin": "ast",
+      "id": "blockchain_blockchain_blockchain_ischainvalid",
+      "community": 2,
+      "norm_label": ".ischainvalid()"
+    },
+    {
+      "label": ".addTransaction()",
+      "file_type": "code",
+      "source_file": "src/blockchain/Blockchain.ts",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "blockchain_blockchain_blockchain_addtransaction",
       "community": 2,
@@ -1307,7 +1307,7 @@
       "label": ".minePendingTransactions()",
       "file_type": "code",
       "source_file": "src/blockchain/Blockchain.ts",
-      "source_location": "L34",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "blockchain_blockchain_blockchain_minependingtransactions",
       "community": 2,
@@ -1344,10 +1344,20 @@
       "norm_label": "mining.ts"
     },
     {
+      "label": "BlockCandidate",
+      "file_type": "code",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "blockchain_mining_blockcandidate",
+      "community": 2,
+      "norm_label": "blockcandidate"
+    },
+    {
       "label": "mineBlock()",
       "file_type": "code",
       "source_file": "src/blockchain/mining.ts",
-      "source_location": "L5",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "blockchain_mining_mineblock",
       "community": 2,
@@ -1542,6 +1552,26 @@
       "id": "unit_blockchain_test",
       "community": 2,
       "norm_label": "blockchain.test.ts"
+    },
+    {
+      "label": "difficulty.test.ts",
+      "file_type": "code",
+      "source_file": "tests/unit/difficulty.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "unit_difficulty_test",
+      "community": 2,
+      "norm_label": "difficulty.test.ts"
+    },
+    {
+      "label": "savedEnv",
+      "file_type": "code",
+      "source_file": "tests/unit/difficulty.test.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "unit_difficulty_test_savedenv",
+      "community": 2,
+      "norm_label": "savedenv"
     },
     {
       "label": "hash.test.ts",
@@ -1752,6 +1782,216 @@
       "id": "vitest_config",
       "community": 14,
       "norm_label": "vitest.config.ts"
+    },
+    {
+      "label": "GAP_ANALYSIS.md",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "gap_analysis",
+      "community": 12,
+      "norm_label": "gap_analysis.md"
+    },
+    {
+      "label": "Gap Analysis \u2014 CoffeeChain Ledger",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "community": 12,
+      "norm_label": "gap analysis \u2014 coffeechain ledger"
+    },
+    {
+      "label": "Verified Status (tested live)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "gap_analysis_verified_status_tested_live",
+      "community": 12,
+      "norm_label": "verified status (tested live)"
+    },
+    {
+      "label": "\ud83d\udd34 Must fix",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "gap_analysis_must_fix",
+      "community": 12,
+      "norm_label": "\ud83d\udd34 must fix"
+    },
+    {
+      "label": "\ud83d\udfe1 Should fix (VG polish)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "gap_analysis_should_fix_vg_polish",
+      "community": 12,
+      "norm_label": "\ud83d\udfe1 should fix (vg polish)"
+    },
+    {
+      "label": "\ud83d\udfe2 Minor / code quality",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "gap_analysis_minor_code_quality",
+      "community": 12,
+      "norm_label": "\ud83d\udfe2 minor / code quality"
+    },
+    {
+      "label": "\u2753 Cannot verify from here (submission steps)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L61",
+      "_origin": "ast",
+      "id": "gap_analysis_cannot_verify_from_here_submission_steps",
+      "community": 12,
+      "norm_label": "\u2753 cannot verify from here (submission steps)"
+    },
+    {
+      "label": "Bottom line",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "gap_analysis_bottom_line",
+      "community": 12,
+      "norm_label": "bottom line"
+    },
+    {
+      "label": "\ud83d\udee0\ufe0f Fix-It Checklist for a Junior Dev",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "community": 12,
+      "norm_label": "\ud83d\udee0\ufe0f fix-it checklist for a junior dev"
+    },
+    {
+      "label": "- [x] Task 1 \u2014 Add real commit links to the README (must do, graded)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L80",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_1_add_real_commit_links_to_the_readme_must_do_graded",
+      "community": 12,
+      "norm_label": "- [x] task 1 \u2014 add real commit links to the readme (must do, graded)"
+    },
+    {
+      "label": "- [x] Task 2 \u2014 Test that invalid transactions get rejected (must do, VG)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L109",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_2_test_that_invalid_transactions_get_rejected_must_do_vg",
+      "community": 12,
+      "norm_label": "- [x] task 2 \u2014 test that invalid transactions get rejected (must do, vg)"
+    },
+    {
+      "label": "- [x] Task 3 \u2014 Serve the endpoints at the spec paths (recommended)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L144",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_3_serve_the_endpoints_at_the_spec_paths_recommended",
+      "community": 12,
+      "norm_label": "- [x] task 3 \u2014 serve the endpoints at the spec paths (recommended)"
+    },
+    {
+      "label": "- [x] Task 4 \u2014 Fill in `.env.example` (easy)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L170",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_4_fill_in_env_example_easy",
+      "community": 12,
+      "norm_label": "- [x] task 4 \u2014 fill in `.env.example` (easy)"
+    },
+    {
+      "label": "- [x] Task 5 \u2014 Add a unit test for `getDifficulty()` (VG polish)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L190",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_5_add_a_unit_test_for_getdifficulty_vg_polish",
+      "community": 12,
+      "norm_label": "- [x] task 5 \u2014 add a unit test for `getdifficulty()` (vg polish)"
+    },
+    {
+      "label": "- [x] Task 6 \u2014 Fix the Roadmap progress tracker (cosmetic but shows care)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L234",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_6_fix_the_roadmap_progress_tracker_cosmetic_but_shows_care",
+      "community": 12,
+      "norm_label": "- [x] task 6 \u2014 fix the roadmap progress tracker (cosmetic but shows care)"
+    },
+    {
+      "label": "- [x] Task 7 \u2014 Remove the unused dependency (optional, tidy)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L249",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_7_remove_the_unused_dependency_optional_tidy",
+      "community": 12,
+      "norm_label": "- [x] task 7 \u2014 remove the unused dependency (optional, tidy)"
+    },
+    {
+      "label": "- [x] Task 8 \u2014 Type the hash function properly (optional, tidy)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L268",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_8_type_the_hash_function_properly_optional_tidy",
+      "community": 12,
+      "norm_label": "- [x] task 8 \u2014 type the hash function properly (optional, tidy)"
+    },
+    {
+      "label": "- [x] Task 9 \u2014 Simplify double Block construction in mining (optional, tidy)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L288",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_9_simplify_double_block_construction_in_mining_optional_tidy",
+      "community": 12,
+      "norm_label": "- [x] task 9 \u2014 simplify double block construction in mining (optional, tidy)"
+    },
+    {
+      "label": "- [x] Task 10 \u2014 Add a chain integrity check (optional, \"real blockchain\" polish)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L325",
+      "_origin": "ast",
+      "id": "gap_analysis_x_task_10_add_a_chain_integrity_check_optional_real_blockchain_polish",
+      "community": 12,
+      "norm_label": "- [x] task 10 \u2014 add a chain integrity check (optional, \"real blockchain\" polish)"
+    },
+    {
+      "label": "- [ ] Task 11 \u2014 Final verification pass",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L370",
+      "_origin": "ast",
+      "id": "gap_analysis_task_11_final_verification_pass",
+      "community": 12,
+      "norm_label": "- [ ] task 11 \u2014 final verification pass"
+    },
+    {
+      "label": "Quick reference \u2014 red\u2192green commit pairs (for Task 1)",
+      "file_type": "document",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L387",
+      "_origin": "ast",
+      "id": "gap_analysis_quick_reference_red_green_commit_pairs_for_task_1",
+      "community": 12,
+      "norm_label": "quick reference \u2014 red\u2192green commit pairs (for task 1)"
     },
     {
       "label": "README.md",
@@ -2190,7 +2430,7 @@
       "source_location": "L191",
       "_origin": "ast",
       "id": "roadmap_milestone_9_environment_configuration_vg",
-      "community": 12,
+      "community": 0,
       "norm_label": "\u2699\ufe0f milestone 9 \u2014 environment configuration (vg)"
     },
     {
@@ -2200,7 +2440,7 @@
       "source_location": "L193",
       "_origin": "ast",
       "id": "roadmap_development",
-      "community": 12,
+      "community": 0,
       "norm_label": "development"
     },
     {
@@ -2210,7 +2450,7 @@
       "source_location": "L200",
       "_origin": "ast",
       "id": "roadmap_testing",
-      "community": 12,
+      "community": 0,
       "norm_label": "testing"
     },
     {
@@ -2220,7 +2460,7 @@
       "source_location": "L207",
       "_origin": "ast",
       "id": "roadmap_goals_207",
-      "community": 12,
+      "community": 0,
       "norm_label": "goals"
     },
     {
@@ -2331,9 +2571,9 @@
       "source_file": "openapi.json",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi",
-      "target": "openapi_components",
-      "confidence_score": 1.0
+      "target": "openapi_components"
     },
     {
       "relation": "contains",
@@ -2341,9 +2581,9 @@
       "source_file": "openapi.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi",
-      "target": "openapi_info",
-      "confidence_score": 1.0
+      "target": "openapi_info"
     },
     {
       "relation": "contains",
@@ -2351,9 +2591,9 @@
       "source_file": "openapi.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi",
-      "target": "openapi_openapi",
-      "confidence_score": 1.0
+      "target": "openapi_openapi"
     },
     {
       "relation": "contains",
@@ -2361,9 +2601,9 @@
       "source_file": "openapi.json",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi",
-      "target": "openapi_paths",
-      "confidence_score": 1.0
+      "target": "openapi_paths"
     },
     {
       "relation": "contains",
@@ -2371,9 +2611,9 @@
       "source_file": "openapi.json",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi",
-      "target": "openapi_servers",
-      "confidence_score": 1.0
+      "target": "openapi_servers"
     },
     {
       "relation": "contains",
@@ -2381,9 +2621,9 @@
       "source_file": "openapi.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_info",
-      "target": "openapi_info_description",
-      "confidence_score": 1.0
+      "target": "openapi_info_description"
     },
     {
       "relation": "contains",
@@ -2391,9 +2631,9 @@
       "source_file": "openapi.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_info",
-      "target": "openapi_info_title",
-      "confidence_score": 1.0
+      "target": "openapi_info_title"
     },
     {
       "relation": "contains",
@@ -2401,9 +2641,9 @@
       "source_file": "openapi.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_info",
-      "target": "openapi_info_version",
-      "confidence_score": 1.0
+      "target": "openapi_info_version"
     },
     {
       "relation": "contains",
@@ -2411,9 +2651,9 @@
       "source_file": "openapi.json",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_components",
-      "target": "openapi_components_parameters",
-      "confidence_score": 1.0
+      "target": "openapi_components_parameters"
     },
     {
       "relation": "contains",
@@ -2421,9 +2661,9 @@
       "source_file": "openapi.json",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_components",
-      "target": "openapi_components_schemas",
-      "confidence_score": 1.0
+      "target": "openapi_components_schemas"
     },
     {
       "relation": "contains",
@@ -2431,9 +2671,9 @@
       "source_file": "openapi.json",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_components_schemas",
-      "target": "openapi_schemas_block",
-      "confidence_score": 1.0
+      "target": "openapi_schemas_block"
     },
     {
       "relation": "contains",
@@ -2441,9 +2681,9 @@
       "source_file": "openapi.json",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_components_schemas",
-      "target": "openapi_schemas_transaction",
-      "confidence_score": 1.0
+      "target": "openapi_schemas_transaction"
     },
     {
       "relation": "contains",
@@ -2451,9 +2691,9 @@
       "source_file": "openapi.json",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_schemas_transaction",
-      "target": "openapi_transaction_properties",
-      "confidence_score": 1.0
+      "target": "openapi_transaction_properties"
     },
     {
       "relation": "contains",
@@ -2461,9 +2701,9 @@
       "source_file": "openapi.json",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_schemas_transaction",
-      "target": "openapi_transaction_required",
-      "confidence_score": 1.0
+      "target": "openapi_transaction_required"
     },
     {
       "relation": "contains",
@@ -2471,9 +2711,9 @@
       "source_file": "openapi.json",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_schemas_transaction",
-      "target": "openapi_transaction_type",
-      "confidence_score": 1.0
+      "target": "openapi_transaction_type"
     },
     {
       "relation": "contains",
@@ -2481,9 +2721,9 @@
       "source_file": "openapi.json",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_transaction_properties",
-      "target": "openapi_properties_batchid",
-      "confidence_score": 1.0
+      "target": "openapi_properties_batchid"
     },
     {
       "relation": "contains",
@@ -2491,9 +2731,9 @@
       "source_file": "openapi.json",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_transaction_properties",
-      "target": "openapi_properties_recipient",
-      "confidence_score": 1.0
+      "target": "openapi_properties_recipient"
     },
     {
       "relation": "contains",
@@ -2501,9 +2741,9 @@
       "source_file": "openapi.json",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_transaction_properties",
-      "target": "openapi_properties_sender",
-      "confidence_score": 1.0
+      "target": "openapi_properties_sender"
     },
     {
       "relation": "contains",
@@ -2511,9 +2751,9 @@
       "source_file": "openapi.json",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_transaction_properties",
-      "target": "openapi_properties_weightkg",
-      "confidence_score": 1.0
+      "target": "openapi_properties_weightkg"
     },
     {
       "relation": "contains",
@@ -2521,9 +2761,9 @@
       "source_file": "openapi.json",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_sender",
-      "target": "openapi_sender_example",
-      "confidence_score": 1.0
+      "target": "openapi_sender_example"
     },
     {
       "relation": "contains",
@@ -2531,9 +2771,9 @@
       "source_file": "openapi.json",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_sender",
-      "target": "openapi_sender_minlength",
-      "confidence_score": 1.0
+      "target": "openapi_sender_minlength"
     },
     {
       "relation": "contains",
@@ -2541,9 +2781,9 @@
       "source_file": "openapi.json",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_sender",
-      "target": "openapi_sender_type",
-      "confidence_score": 1.0
+      "target": "openapi_sender_type"
     },
     {
       "relation": "contains",
@@ -2551,9 +2791,9 @@
       "source_file": "openapi.json",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_recipient",
-      "target": "openapi_recipient_example",
-      "confidence_score": 1.0
+      "target": "openapi_recipient_example"
     },
     {
       "relation": "contains",
@@ -2561,9 +2801,9 @@
       "source_file": "openapi.json",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_recipient",
-      "target": "openapi_recipient_minlength",
-      "confidence_score": 1.0
+      "target": "openapi_recipient_minlength"
     },
     {
       "relation": "contains",
@@ -2571,9 +2811,9 @@
       "source_file": "openapi.json",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_recipient",
-      "target": "openapi_recipient_type",
-      "confidence_score": 1.0
+      "target": "openapi_recipient_type"
     },
     {
       "relation": "contains",
@@ -2581,9 +2821,9 @@
       "source_file": "openapi.json",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_batchid",
-      "target": "openapi_batchid_example",
-      "confidence_score": 1.0
+      "target": "openapi_batchid_example"
     },
     {
       "relation": "contains",
@@ -2591,9 +2831,9 @@
       "source_file": "openapi.json",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_batchid",
-      "target": "openapi_batchid_minlength",
-      "confidence_score": 1.0
+      "target": "openapi_batchid_minlength"
     },
     {
       "relation": "contains",
@@ -2601,9 +2841,9 @@
       "source_file": "openapi.json",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_batchid",
-      "target": "openapi_batchid_type",
-      "confidence_score": 1.0
+      "target": "openapi_batchid_type"
     },
     {
       "relation": "contains",
@@ -2611,9 +2851,9 @@
       "source_file": "openapi.json",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_weightkg",
-      "target": "openapi_weightkg_example",
-      "confidence_score": 1.0
+      "target": "openapi_weightkg_example"
     },
     {
       "relation": "contains",
@@ -2621,9 +2861,9 @@
       "source_file": "openapi.json",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_weightkg",
-      "target": "openapi_weightkg_exclusiveminimum",
-      "confidence_score": 1.0
+      "target": "openapi_weightkg_exclusiveminimum"
     },
     {
       "relation": "contains",
@@ -2631,9 +2871,9 @@
       "source_file": "openapi.json",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_weightkg",
-      "target": "openapi_weightkg_minimum",
-      "confidence_score": 1.0
+      "target": "openapi_weightkg_minimum"
     },
     {
       "relation": "contains",
@@ -2641,9 +2881,9 @@
       "source_file": "openapi.json",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_weightkg",
-      "target": "openapi_weightkg_type",
-      "confidence_score": 1.0
+      "target": "openapi_weightkg_type"
     },
     {
       "relation": "contains",
@@ -2651,9 +2891,9 @@
       "source_file": "openapi.json",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_schemas_block",
-      "target": "openapi_block_properties",
-      "confidence_score": 1.0
+      "target": "openapi_block_properties"
     },
     {
       "relation": "contains",
@@ -2661,9 +2901,9 @@
       "source_file": "openapi.json",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_schemas_block",
-      "target": "openapi_block_required",
-      "confidence_score": 1.0
+      "target": "openapi_block_required"
     },
     {
       "relation": "contains",
@@ -2671,9 +2911,9 @@
       "source_file": "openapi.json",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_schemas_block",
-      "target": "openapi_block_type",
-      "confidence_score": 1.0
+      "target": "openapi_block_type"
     },
     {
       "relation": "contains",
@@ -2681,9 +2921,9 @@
       "source_file": "openapi.json",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_block_properties",
-      "target": "openapi_properties_hash",
-      "confidence_score": 1.0
+      "target": "openapi_properties_hash"
     },
     {
       "relation": "contains",
@@ -2691,9 +2931,9 @@
       "source_file": "openapi.json",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_block_properties",
-      "target": "openapi_properties_index",
-      "confidence_score": 1.0
+      "target": "openapi_properties_index"
     },
     {
       "relation": "contains",
@@ -2701,9 +2941,9 @@
       "source_file": "openapi.json",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_block_properties",
-      "target": "openapi_properties_nonce",
-      "confidence_score": 1.0
+      "target": "openapi_properties_nonce"
     },
     {
       "relation": "contains",
@@ -2711,9 +2951,9 @@
       "source_file": "openapi.json",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_block_properties",
-      "target": "openapi_properties_previoushash",
-      "confidence_score": 1.0
+      "target": "openapi_properties_previoushash"
     },
     {
       "relation": "contains",
@@ -2721,9 +2961,9 @@
       "source_file": "openapi.json",
       "source_location": "L54",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_block_properties",
-      "target": "openapi_properties_timestamp",
-      "confidence_score": 1.0
+      "target": "openapi_properties_timestamp"
     },
     {
       "relation": "contains",
@@ -2731,9 +2971,9 @@
       "source_file": "openapi.json",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_block_properties",
-      "target": "openapi_properties_transactions",
-      "confidence_score": 1.0
+      "target": "openapi_properties_transactions"
     },
     {
       "relation": "contains",
@@ -2741,9 +2981,9 @@
       "source_file": "openapi.json",
       "source_location": "L52",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_index",
-      "target": "openapi_index_example",
-      "confidence_score": 1.0
+      "target": "openapi_index_example"
     },
     {
       "relation": "contains",
@@ -2751,9 +2991,9 @@
       "source_file": "openapi.json",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_index",
-      "target": "openapi_index_type",
-      "confidence_score": 1.0
+      "target": "openapi_index_type"
     },
     {
       "relation": "contains",
@@ -2761,9 +3001,9 @@
       "source_file": "openapi.json",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_timestamp",
-      "target": "openapi_timestamp_example",
-      "confidence_score": 1.0
+      "target": "openapi_timestamp_example"
     },
     {
       "relation": "contains",
@@ -2771,9 +3011,9 @@
       "source_file": "openapi.json",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_timestamp",
-      "target": "openapi_timestamp_type",
-      "confidence_score": 1.0
+      "target": "openapi_timestamp_type"
     },
     {
       "relation": "contains",
@@ -2781,9 +3021,9 @@
       "source_file": "openapi.json",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_transactions",
-      "target": "openapi_transactions_items",
-      "confidence_score": 1.0
+      "target": "openapi_transactions_items"
     },
     {
       "relation": "contains",
@@ -2791,9 +3031,9 @@
       "source_file": "openapi.json",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_transactions",
-      "target": "openapi_transactions_type",
-      "confidence_score": 1.0
+      "target": "openapi_transactions_type"
     },
     {
       "relation": "contains",
@@ -2801,9 +3041,9 @@
       "source_file": "openapi.json",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_transactions_items",
-      "target": "openapi_items_ref",
-      "confidence_score": 1.0
+      "target": "openapi_items_ref"
     },
     {
       "relation": "contains",
@@ -2811,9 +3051,9 @@
       "source_file": "openapi.json",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_previoushash",
-      "target": "openapi_previoushash_example",
-      "confidence_score": 1.0
+      "target": "openapi_previoushash_example"
     },
     {
       "relation": "contains",
@@ -2821,9 +3061,9 @@
       "source_file": "openapi.json",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_previoushash",
-      "target": "openapi_previoushash_type",
-      "confidence_score": 1.0
+      "target": "openapi_previoushash_type"
     },
     {
       "relation": "contains",
@@ -2831,9 +3071,9 @@
       "source_file": "openapi.json",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_nonce",
-      "target": "openapi_nonce_example",
-      "confidence_score": 1.0
+      "target": "openapi_nonce_example"
     },
     {
       "relation": "contains",
@@ -2841,9 +3081,9 @@
       "source_file": "openapi.json",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_nonce",
-      "target": "openapi_nonce_type",
-      "confidence_score": 1.0
+      "target": "openapi_nonce_type"
     },
     {
       "relation": "contains",
@@ -2851,9 +3091,9 @@
       "source_file": "openapi.json",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_hash",
-      "target": "openapi_hash_example",
-      "confidence_score": 1.0
+      "target": "openapi_hash_example"
     },
     {
       "relation": "contains",
@@ -2861,9 +3101,9 @@
       "source_file": "openapi.json",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_properties_hash",
-      "target": "openapi_hash_type",
-      "confidence_score": 1.0
+      "target": "openapi_hash_type"
     },
     {
       "relation": "contains",
@@ -2872,7 +3112,7 @@
       "source_location": "L90",
       "weight": 1.0,
       "source": "openapi_paths",
-      "target": "openapi_paths_api_blockchain",
+      "target": "openapi_paths_blockchain",
       "confidence_score": 1.0
     },
     {
@@ -2882,7 +3122,7 @@
       "source_location": "L163",
       "weight": 1.0,
       "source": "openapi_paths",
-      "target": "openapi_paths_api_mine",
+      "target": "openapi_paths_mine",
       "confidence_score": 1.0
     },
     {
@@ -2892,7 +3132,7 @@
       "source_location": "L122",
       "weight": 1.0,
       "source": "openapi_paths",
-      "target": "openapi_paths_api_transactions",
+      "target": "openapi_paths_transactions",
       "confidence_score": 1.0
     },
     {
@@ -2901,8 +3141,8 @@
       "source_file": "openapi.json",
       "source_location": "L91",
       "weight": 1.0,
-      "source": "openapi_paths_api_blockchain",
-      "target": "openapi_api_blockchain_get",
+      "source": "openapi_paths_blockchain",
+      "target": "openapi_blockchain_get",
       "confidence_score": 1.0
     },
     {
@@ -2911,7 +3151,7 @@
       "source_file": "openapi.json",
       "source_location": "L93",
       "weight": 1.0,
-      "source": "openapi_api_blockchain_get",
+      "source": "openapi_blockchain_get",
       "target": "openapi_get_responses",
       "confidence_score": 1.0
     },
@@ -2921,7 +3161,7 @@
       "source_file": "openapi.json",
       "source_location": "L92",
       "weight": 1.0,
-      "source": "openapi_api_blockchain_get",
+      "source": "openapi_blockchain_get",
       "target": "openapi_get_summary",
       "confidence_score": 1.0
     },
@@ -2931,9 +3171,9 @@
       "source_file": "openapi.json",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_get_responses",
-      "target": "openapi_responses_200",
-      "confidence_score": 1.0
+      "target": "openapi_responses_200"
     },
     {
       "relation": "contains",
@@ -2941,9 +3181,9 @@
       "source_file": "openapi.json",
       "source_location": "L167",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_post_responses",
-      "target": "openapi_responses_200",
-      "confidence_score": 1.0
+      "target": "openapi_responses_200"
     },
     {
       "relation": "contains",
@@ -2951,9 +3191,9 @@
       "source_file": "openapi.json",
       "source_location": "L169",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_responses_200",
-      "target": "openapi_200_content",
-      "confidence_score": 1.0
+      "target": "openapi_200_content"
     },
     {
       "relation": "contains",
@@ -2961,9 +3201,9 @@
       "source_file": "openapi.json",
       "source_location": "L168",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_responses_200",
-      "target": "openapi_200_description",
-      "confidence_score": 1.0
+      "target": "openapi_200_description"
     },
     {
       "relation": "contains",
@@ -2971,9 +3211,9 @@
       "source_file": "openapi.json",
       "source_location": "L170",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_200_content",
-      "target": "openapi_content_application_json",
-      "confidence_score": 1.0
+      "target": "openapi_content_application_json"
     },
     {
       "relation": "contains",
@@ -2981,9 +3221,9 @@
       "source_file": "openapi.json",
       "source_location": "L138",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_201_content",
-      "target": "openapi_content_application_json",
-      "confidence_score": 1.0
+      "target": "openapi_content_application_json"
     },
     {
       "relation": "contains",
@@ -2991,9 +3231,9 @@
       "source_file": "openapi.json",
       "source_location": "L128",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_content_application_json",
-      "target": "openapi_application_json_schema",
-      "confidence_score": 1.0
+      "target": "openapi_application_json_schema"
     },
     {
       "relation": "contains",
@@ -3001,9 +3241,9 @@
       "source_file": "openapi.json",
       "source_location": "L127",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_requestbody_content",
-      "target": "openapi_content_application_json",
-      "confidence_score": 1.0
+      "target": "openapi_content_application_json"
     },
     {
       "relation": "contains",
@@ -3011,8 +3251,8 @@
       "source_file": "openapi.json",
       "source_location": "L123",
       "weight": 1.0,
-      "source": "openapi_paths_api_transactions",
-      "target": "openapi_api_transactions_post",
+      "source": "openapi_paths_transactions",
+      "target": "openapi_transactions_post",
       "confidence_score": 1.0
     },
     {
@@ -3021,7 +3261,7 @@
       "source_file": "openapi.json",
       "source_location": "L125",
       "weight": 1.0,
-      "source": "openapi_api_transactions_post",
+      "source": "openapi_transactions_post",
       "target": "openapi_post_requestbody",
       "confidence_score": 1.0
     },
@@ -3031,7 +3271,7 @@
       "source_file": "openapi.json",
       "source_location": "L134",
       "weight": 1.0,
-      "source": "openapi_api_transactions_post",
+      "source": "openapi_transactions_post",
       "target": "openapi_post_responses",
       "confidence_score": 1.0
     },
@@ -3041,7 +3281,7 @@
       "source_file": "openapi.json",
       "source_location": "L124",
       "weight": 1.0,
-      "source": "openapi_api_transactions_post",
+      "source": "openapi_transactions_post",
       "target": "openapi_post_summary",
       "confidence_score": 1.0
     },
@@ -3051,7 +3291,7 @@
       "source_file": "openapi.json",
       "source_location": "L165",
       "weight": 1.0,
-      "source": "openapi_api_mine_post",
+      "source": "openapi_mine_post",
       "target": "openapi_post_summary",
       "confidence_score": 1.0
     },
@@ -3061,9 +3301,9 @@
       "source_file": "openapi.json",
       "source_location": "L126",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_post_requestbody",
-      "target": "openapi_requestbody_content",
-      "confidence_score": 1.0
+      "target": "openapi_requestbody_content"
     },
     {
       "relation": "contains",
@@ -3071,7 +3311,7 @@
       "source_file": "openapi.json",
       "source_location": "L166",
       "weight": 1.0,
-      "source": "openapi_api_mine_post",
+      "source": "openapi_mine_post",
       "target": "openapi_post_responses",
       "confidence_score": 1.0
     },
@@ -3081,9 +3321,9 @@
       "source_file": "openapi.json",
       "source_location": "L135",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_post_responses",
-      "target": "openapi_responses_201",
-      "confidence_score": 1.0
+      "target": "openapi_responses_201"
     },
     {
       "relation": "contains",
@@ -3091,9 +3331,9 @@
       "source_file": "openapi.json",
       "source_location": "L157",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_post_responses",
-      "target": "openapi_responses_400",
-      "confidence_score": 1.0
+      "target": "openapi_responses_400"
     },
     {
       "relation": "contains",
@@ -3101,9 +3341,9 @@
       "source_file": "openapi.json",
       "source_location": "L137",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_responses_201",
-      "target": "openapi_201_content",
-      "confidence_score": 1.0
+      "target": "openapi_201_content"
     },
     {
       "relation": "contains",
@@ -3111,9 +3351,9 @@
       "source_file": "openapi.json",
       "source_location": "L136",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_responses_201",
-      "target": "openapi_201_description",
-      "confidence_score": 1.0
+      "target": "openapi_201_description"
     },
     {
       "relation": "contains",
@@ -3121,9 +3361,9 @@
       "source_file": "openapi.json",
       "source_location": "L158",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_responses_400",
-      "target": "openapi_400_description",
-      "confidence_score": 1.0
+      "target": "openapi_400_description"
     },
     {
       "relation": "contains",
@@ -3131,8 +3371,8 @@
       "source_file": "openapi.json",
       "source_location": "L164",
       "weight": 1.0,
-      "source": "openapi_paths_api_mine",
-      "target": "openapi_api_mine_post",
+      "source": "openapi_paths_mine",
+      "target": "openapi_mine_post",
       "confidence_score": 1.0
     },
     {
@@ -3141,9 +3381,9 @@
       "source_file": "package.json",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_author",
-      "confidence_score": 1.0
+      "target": "package_author"
     },
     {
       "relation": "contains",
@@ -3151,9 +3391,9 @@
       "source_file": "package.json",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_dependencies",
-      "confidence_score": 1.0
+      "target": "package_dependencies"
     },
     {
       "relation": "contains",
@@ -3161,9 +3401,9 @@
       "source_file": "package.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_description",
-      "confidence_score": 1.0
+      "target": "package_description"
     },
     {
       "relation": "contains",
@@ -3171,9 +3411,9 @@
       "source_file": "package.json",
       "source_location": "L39",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_devdependencies",
-      "confidence_score": 1.0
+      "target": "package_devdependencies"
     },
     {
       "relation": "contains",
@@ -3181,9 +3421,9 @@
       "source_file": "package.json",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_keywords",
-      "confidence_score": 1.0
+      "target": "package_keywords"
     },
     {
       "relation": "contains",
@@ -3191,9 +3431,9 @@
       "source_file": "package.json",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_license",
-      "confidence_score": 1.0
+      "target": "package_license"
     },
     {
       "relation": "contains",
@@ -3201,9 +3441,9 @@
       "source_file": "package.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_main",
-      "confidence_score": 1.0
+      "target": "package_main"
     },
     {
       "relation": "contains",
@@ -3211,9 +3451,9 @@
       "source_file": "package.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_name",
-      "confidence_score": 1.0
+      "target": "package_name"
     },
     {
       "relation": "contains",
@@ -3221,9 +3461,9 @@
       "source_file": "package.json",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_scripts",
-      "confidence_score": 1.0
+      "target": "package_scripts"
     },
     {
       "relation": "contains",
@@ -3231,9 +3471,9 @@
       "source_file": "package.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_type",
-      "confidence_score": 1.0
+      "target": "package_type"
     },
     {
       "relation": "contains",
@@ -3241,9 +3481,9 @@
       "source_file": "package.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_version",
-      "confidence_score": 1.0
+      "target": "package_version"
     },
     {
       "relation": "contains",
@@ -3251,9 +3491,9 @@
       "source_file": "package.json",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_build",
-      "confidence_score": 1.0
+      "target": "package_scripts_build"
     },
     {
       "relation": "contains",
@@ -3261,9 +3501,9 @@
       "source_file": "package.json",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_check",
-      "confidence_score": 1.0
+      "target": "package_scripts_check"
     },
     {
       "relation": "contains",
@@ -3271,9 +3511,9 @@
       "source_file": "package.json",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_coverage",
-      "confidence_score": 1.0
+      "target": "package_scripts_coverage"
     },
     {
       "relation": "contains",
@@ -3281,9 +3521,9 @@
       "source_file": "package.json",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_dev",
-      "confidence_score": 1.0
+      "target": "package_scripts_dev"
     },
     {
       "relation": "contains",
@@ -3291,9 +3531,9 @@
       "source_file": "package.json",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_lint",
-      "confidence_score": 1.0
+      "target": "package_scripts_lint"
     },
     {
       "relation": "contains",
@@ -3301,9 +3541,9 @@
       "source_file": "package.json",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_openapi",
-      "confidence_score": 1.0
+      "target": "package_scripts_openapi"
     },
     {
       "relation": "contains",
@@ -3311,9 +3551,9 @@
       "source_file": "package.json",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_start",
-      "confidence_score": 1.0
+      "target": "package_scripts_start"
     },
     {
       "relation": "contains",
@@ -3321,9 +3561,9 @@
       "source_file": "package.json",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_test",
-      "confidence_score": 1.0
+      "target": "package_scripts_test"
     },
     {
       "relation": "contains",
@@ -3331,9 +3571,9 @@
       "source_file": "package.json",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_test_run",
-      "confidence_score": 1.0
+      "target": "package_scripts_test_run"
     },
     {
       "relation": "contains",
@@ -3341,9 +3581,9 @@
       "source_file": "package.json",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_test_watch",
-      "confidence_score": 1.0
+      "target": "package_scripts_test_watch"
     },
     {
       "relation": "contains",
@@ -3351,9 +3591,9 @@
       "source_file": "package.json",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_asteasolutions_zod_to_openapi",
-      "confidence_score": 1.0
+      "target": "package_dependencies_asteasolutions_zod_to_openapi"
     },
     {
       "relation": "contains",
@@ -3361,9 +3601,9 @@
       "source_file": "package.json",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_cors",
-      "confidence_score": 1.0
+      "target": "package_dependencies_cors"
     },
     {
       "relation": "contains",
@@ -3371,9 +3611,9 @@
       "source_file": "package.json",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_dotenv",
-      "confidence_score": 1.0
+      "target": "package_dependencies_dotenv"
     },
     {
       "relation": "contains",
@@ -3381,9 +3621,9 @@
       "source_file": "package.json",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_express",
-      "confidence_score": 1.0
+      "target": "package_dependencies_express"
     },
     {
       "relation": "contains",
@@ -3391,19 +3631,9 @@
       "source_file": "package.json",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_scalar_express_api_reference",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "package.json",
-      "source_location": "L36",
-      "weight": 1.0,
-      "source": "package_dependencies",
-      "target": "package_dependencies_swagger_ui_express",
-      "confidence_score": 1.0
+      "target": "package_dependencies_scalar_express_api_reference"
     },
     {
       "relation": "contains",
@@ -3411,9 +3641,9 @@
       "source_file": "package.json",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_zod",
-      "confidence_score": 1.0
+      "target": "package_dependencies_zod"
     },
     {
       "relation": "contains",
@@ -3421,9 +3651,9 @@
       "source_file": "package.json",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_supertest",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_supertest"
     },
     {
       "relation": "contains",
@@ -3431,9 +3661,9 @@
       "source_file": "package.json",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_tsx",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_tsx"
     },
     {
       "relation": "contains",
@@ -3441,9 +3671,9 @@
       "source_file": "package.json",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_cors",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_cors"
     },
     {
       "relation": "contains",
@@ -3451,9 +3681,9 @@
       "source_file": "package.json",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_express",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_express"
     },
     {
       "relation": "contains",
@@ -3461,9 +3691,9 @@
       "source_file": "package.json",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_node",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_node"
     },
     {
       "relation": "contains",
@@ -3471,9 +3701,9 @@
       "source_file": "package.json",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_supertest",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_supertest"
     },
     {
       "relation": "contains",
@@ -3481,9 +3711,9 @@
       "source_file": "package.json",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_typescript",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_typescript"
     },
     {
       "relation": "contains",
@@ -3491,9 +3721,9 @@
       "source_file": "package.json",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vitest",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_vitest"
     },
     {
       "relation": "contains",
@@ -3501,9 +3731,9 @@
       "source_file": "package.json",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vitest_coverage_v8",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_vitest_coverage_v8"
     },
     {
       "relation": "contains",
@@ -3511,9 +3741,9 @@
       "source_file": "src/api/index.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_index",
-      "target": "api_index_blockchain",
-      "confidence_score": 1.0
+      "target": "api_index_blockchain"
     },
     {
       "relation": "contains",
@@ -3521,9 +3751,9 @@
       "source_file": "src/api/index.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_index",
-      "target": "api_index_resetblockchain",
-      "confidence_score": 1.0
+      "target": "api_index_resetblockchain"
     },
     {
       "relation": "imports_from",
@@ -3532,9 +3762,9 @@
       "source_file": "src/api/index.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_index",
-      "target": "blockchain_blockchain",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain"
     },
     {
       "relation": "imports",
@@ -3543,9 +3773,9 @@
       "source_file": "src/api/index.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_index",
-      "target": "blockchain_blockchain_blockchain",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain_blockchain"
     },
     {
       "relation": "imports_from",
@@ -3554,9 +3784,9 @@
       "source_file": "src/routes/blockchain.routes.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "routes_blockchain_routes",
-      "target": "api_index",
-      "confidence_score": 1.0
+      "target": "api_index"
     },
     {
       "relation": "imports_from",
@@ -3565,9 +3795,9 @@
       "source_file": "src/app.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_app",
-      "target": "api_index",
-      "confidence_score": 1.0
+      "target": "api_index"
     },
     {
       "relation": "imports",
@@ -3576,9 +3806,9 @@
       "source_file": "src/routes/blockchain.routes.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "routes_blockchain_routes",
-      "target": "api_index_blockchain",
-      "confidence_score": 1.0
+      "target": "api_index_blockchain"
     },
     {
       "relation": "imports",
@@ -3587,9 +3817,9 @@
       "source_file": "src/app.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_app",
-      "target": "api_index_resetblockchain",
-      "confidence_score": 1.0
+      "target": "api_index_resetblockchain"
     },
     {
       "relation": "calls",
@@ -3609,9 +3839,9 @@
       "source_file": "tests/integration/api.test.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "integration_api_test",
-      "target": "src_app",
-      "confidence_score": 1.0
+      "target": "src_app"
     },
     {
       "relation": "imports_from",
@@ -3620,9 +3850,9 @@
       "source_file": "src/app.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_app",
-      "target": "routes_blockchain_routes",
-      "confidence_score": 1.0
+      "target": "routes_blockchain_routes"
     },
     {
       "relation": "contains",
@@ -3630,9 +3860,9 @@
       "source_file": "src/app.ts",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_app",
-      "target": "src_app_createapp",
-      "confidence_score": 1.0
+      "target": "src_app_createapp"
     },
     {
       "relation": "imports_from",
@@ -3641,9 +3871,9 @@
       "source_file": "src/server.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_server",
-      "target": "src_app",
-      "confidence_score": 1.0
+      "target": "src_app"
     },
     {
       "relation": "imports",
@@ -3652,9 +3882,9 @@
       "source_file": "tests/integration/api.test.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "integration_api_test",
-      "target": "src_app_createapp",
-      "confidence_score": 1.0
+      "target": "src_app_createapp"
     },
     {
       "relation": "imports",
@@ -3663,9 +3893,9 @@
       "source_file": "src/server.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_server",
-      "target": "src_app_createapp",
-      "confidence_score": 1.0
+      "target": "src_app_createapp"
     },
     {
       "relation": "contains",
@@ -3673,9 +3903,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "imports_from",
@@ -3684,9 +3914,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block",
-      "target": "blockchain_hash",
-      "confidence_score": 1.0
+      "target": "blockchain_hash"
     },
     {
       "relation": "imports",
@@ -3695,9 +3925,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block",
-      "target": "blockchain_hash_calculatehash",
-      "confidence_score": 1.0
+      "target": "blockchain_hash_calculatehash"
     },
     {
       "relation": "imports_from",
@@ -3706,9 +3936,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block",
-      "target": "schemas_transaction_schema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema"
     },
     {
       "relation": "imports",
@@ -3717,9 +3947,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block",
-      "target": "schemas_transaction_schema_transaction",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transaction"
     },
     {
       "relation": "imports_from",
@@ -3728,9 +3958,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "blockchain_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block"
     },
     {
       "relation": "imports_from",
@@ -3739,9 +3969,9 @@
       "source_file": "src/blockchain/mining.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_mining",
-      "target": "blockchain_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block"
     },
     {
       "relation": "imports_from",
@@ -3750,9 +3980,9 @@
       "source_file": "tests/unit/blockchain.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_blockchain_test",
-      "target": "blockchain_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block"
     },
     {
       "relation": "imports_from",
@@ -3761,9 +3991,9 @@
       "source_file": "tests/unit/mining.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_mining_test",
-      "target": "blockchain_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block"
     },
     {
       "relation": "method",
@@ -3771,9 +4001,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block_block",
-      "target": "blockchain_block_block_calculatenewhash",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block_calculatenewhash"
     },
     {
       "relation": "method",
@@ -3781,9 +4011,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block_block",
-      "target": "blockchain_block_block_constructor",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block_constructor"
     },
     {
       "relation": "imports",
@@ -3792,9 +4022,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "references",
@@ -3803,9 +4033,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "references",
@@ -3814,9 +4044,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain_creategenesisblock",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "references",
@@ -3825,9 +4055,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain_getlatestblock",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "references",
@@ -3836,9 +4066,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain_minependingtransactions",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "imports",
@@ -3847,9 +4077,9 @@
       "source_file": "src/blockchain/mining.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_mining",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "imports",
@@ -3858,9 +4088,9 @@
       "source_file": "tests/unit/blockchain.test.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_blockchain_test",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "imports",
@@ -3869,9 +4099,9 @@
       "source_file": "tests/unit/mining.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_mining_test",
-      "target": "blockchain_block_block",
-      "confidence_score": 1.0
+      "target": "blockchain_block_block"
     },
     {
       "relation": "calls",
@@ -3891,9 +4121,9 @@
       "source_file": "src/blockchain/Block.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_block_block_constructor",
-      "target": "schemas_transaction_schema_transaction",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transaction"
     },
     {
       "relation": "calls",
@@ -3912,9 +4142,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "blockchain_blockchain_blockchain",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain_blockchain"
     },
     {
       "relation": "imports_from",
@@ -3923,9 +4153,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "blockchain_mining",
-      "confidence_score": 1.0
+      "target": "blockchain_mining"
     },
     {
       "relation": "imports",
@@ -3934,9 +4164,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "blockchain_mining_mineblock",
-      "confidence_score": 1.0
+      "target": "blockchain_mining_mineblock"
     },
     {
       "relation": "imports_from",
@@ -3945,9 +4175,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "schemas_transaction_schema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema"
     },
     {
       "relation": "imports",
@@ -3956,9 +4186,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain",
-      "target": "schemas_transaction_schema_transaction",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transaction"
     },
     {
       "relation": "imports_from",
@@ -3967,9 +4197,49 @@
       "source_file": "tests/unit/blockchain.test.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_blockchain_test",
-      "target": "blockchain_blockchain",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/Blockchain.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "blockchain_blockchain_blockchain",
+      "target": "blockchain_blockchain_blockchain_addtransaction"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/Blockchain.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "blockchain_blockchain_blockchain",
+      "target": "blockchain_blockchain_blockchain_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/Blockchain.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "blockchain_blockchain_blockchain",
+      "target": "blockchain_blockchain_blockchain_creategenesisblock"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/Blockchain.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "blockchain_blockchain_blockchain",
+      "target": "blockchain_blockchain_blockchain_getlatestblock"
     },
     {
       "relation": "method",
@@ -3978,37 +4248,7 @@
       "source_location": "L30",
       "weight": 1.0,
       "source": "blockchain_blockchain_blockchain",
-      "target": "blockchain_blockchain_blockchain_addtransaction",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/blockchain/Blockchain.ts",
-      "source_location": "L10",
-      "weight": 1.0,
-      "source": "blockchain_blockchain_blockchain",
-      "target": "blockchain_blockchain_blockchain_constructor",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/blockchain/Blockchain.ts",
-      "source_location": "L15",
-      "weight": 1.0,
-      "source": "blockchain_blockchain_blockchain",
-      "target": "blockchain_blockchain_blockchain_creategenesisblock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/blockchain/Blockchain.ts",
-      "source_location": "L26",
-      "weight": 1.0,
-      "source": "blockchain_blockchain_blockchain",
-      "target": "blockchain_blockchain_blockchain_getlatestblock",
+      "target": "blockchain_blockchain_blockchain_ischainvalid",
       "confidence_score": 1.0
     },
     {
@@ -4017,9 +4257,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain",
-      "target": "blockchain_blockchain_blockchain_minependingtransactions",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain_blockchain_minependingtransactions"
     },
     {
       "relation": "references",
@@ -4028,9 +4268,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain",
-      "target": "schemas_transaction_schema_transaction",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transaction"
     },
     {
       "relation": "imports",
@@ -4039,9 +4279,9 @@
       "source_file": "tests/unit/blockchain.test.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_blockchain_test",
-      "target": "blockchain_blockchain_blockchain",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain_blockchain"
     },
     {
       "relation": "calls",
@@ -4050,9 +4290,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain_constructor",
-      "target": "blockchain_blockchain_blockchain_creategenesisblock",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain_blockchain_creategenesisblock"
     },
     {
       "relation": "calls",
@@ -4061,9 +4301,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain_minependingtransactions",
-      "target": "blockchain_blockchain_blockchain_getlatestblock",
-      "confidence_score": 1.0
+      "target": "blockchain_blockchain_blockchain_getlatestblock"
     },
     {
       "relation": "references",
@@ -4072,9 +4312,9 @@
       "source_file": "src/blockchain/Blockchain.ts",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_blockchain_blockchain_addtransaction",
-      "target": "schemas_transaction_schema_transaction",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transaction"
     },
     {
       "relation": "calls",
@@ -4093,8 +4333,19 @@
       "source_file": "src/blockchain/hash.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_hash",
-      "target": "blockchain_hash_calculatehash",
+      "target": "blockchain_hash_calculatehash"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "blockchain_mining",
+      "target": "blockchain_hash",
       "confidence_score": 1.0
     },
     {
@@ -4104,9 +4355,31 @@
       "source_file": "tests/unit/hash.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_hash_test",
-      "target": "blockchain_hash",
+      "target": "blockchain_hash"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "blockchain_mining",
+      "target": "blockchain_hash_calculatehash",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "blockchain_mining_mineblock",
+      "target": "blockchain_hash_calculatehash"
     },
     {
       "relation": "imports",
@@ -4115,8 +4388,18 @@
       "source_file": "tests/unit/hash.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_hash_test",
-      "target": "blockchain_hash_calculatehash",
+      "target": "blockchain_hash_calculatehash"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "blockchain_mining",
+      "target": "blockchain_mining_blockcandidate",
       "confidence_score": 1.0
     },
     {
@@ -4125,9 +4408,9 @@
       "source_file": "src/blockchain/mining.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_mining",
-      "target": "blockchain_mining_mineblock",
-      "confidence_score": 1.0
+      "target": "blockchain_mining_mineblock"
     },
     {
       "relation": "imports_from",
@@ -4136,9 +4419,9 @@
       "source_file": "src/blockchain/mining.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_mining",
-      "target": "config_difficulty",
-      "confidence_score": 1.0
+      "target": "config_difficulty"
     },
     {
       "relation": "imports",
@@ -4147,8 +4430,30 @@
       "source_file": "src/blockchain/mining.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "blockchain_mining",
-      "target": "config_difficulty_getdifficulty",
+      "target": "config_difficulty_getdifficulty"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "blockchain_mining",
+      "target": "schemas_transaction_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "blockchain_mining",
+      "target": "schemas_transaction_schema_transaction",
       "confidence_score": 1.0
     },
     {
@@ -4158,8 +4463,19 @@
       "source_file": "tests/unit/mining.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_mining_test",
-      "target": "blockchain_mining",
+      "target": "blockchain_mining"
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/blockchain/mining.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "blockchain_mining_blockcandidate",
+      "target": "schemas_transaction_schema_transaction",
       "confidence_score": 1.0
     },
     {
@@ -4180,9 +4496,9 @@
       "source_file": "tests/unit/mining.test.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_mining_test",
-      "target": "blockchain_mining_mineblock",
-      "confidence_score": 1.0
+      "target": "blockchain_mining_mineblock"
     },
     {
       "relation": "contains",
@@ -4190,7 +4506,29 @@
       "source_file": "src/config/difficulty.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_difficulty",
+      "target": "config_difficulty_getdifficulty"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/difficulty.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "unit_difficulty_test",
+      "target": "config_difficulty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/difficulty.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "unit_difficulty_test",
       "target": "config_difficulty_getdifficulty",
       "confidence_score": 1.0
     },
@@ -4200,9 +4538,9 @@
       "source_file": "src/middleware/validate.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "middleware_validate",
-      "target": "middleware_validate_validatetransaction",
-      "confidence_score": 1.0
+      "target": "middleware_validate_validatetransaction"
     },
     {
       "relation": "imports_from",
@@ -4211,9 +4549,9 @@
       "source_file": "src/middleware/validate.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "middleware_validate",
-      "target": "schemas_transaction_schema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema"
     },
     {
       "relation": "imports",
@@ -4222,9 +4560,9 @@
       "source_file": "src/middleware/validate.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "middleware_validate",
-      "target": "schemas_transaction_schema_transactionschema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transactionschema"
     },
     {
       "relation": "imports_from",
@@ -4233,9 +4571,9 @@
       "source_file": "src/routes/blockchain.routes.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "routes_blockchain_routes",
-      "target": "middleware_validate",
-      "confidence_score": 1.0
+      "target": "middleware_validate"
     },
     {
       "relation": "imports",
@@ -4244,9 +4582,9 @@
       "source_file": "src/routes/blockchain.routes.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "routes_blockchain_routes",
-      "target": "middleware_validate_validatetransaction",
-      "confidence_score": 1.0
+      "target": "middleware_validate_validatetransaction"
     },
     {
       "relation": "contains",
@@ -4254,9 +4592,9 @@
       "source_file": "src/openapi/generate.ts",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_generate",
-      "target": "openapi_generate_document",
-      "confidence_score": 1.0
+      "target": "openapi_generate_document"
     },
     {
       "relation": "contains",
@@ -4264,9 +4602,9 @@
       "source_file": "src/openapi/generate.ts",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_generate",
-      "target": "openapi_generate_generator",
-      "confidence_score": 1.0
+      "target": "openapi_generate_generator"
     },
     {
       "relation": "contains",
@@ -4274,9 +4612,9 @@
       "source_file": "src/openapi/generate.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_generate",
-      "target": "openapi_generate_registry",
-      "confidence_score": 1.0
+      "target": "openapi_generate_registry"
     },
     {
       "relation": "imports_from",
@@ -4285,9 +4623,9 @@
       "source_file": "src/openapi/generate.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_generate",
-      "target": "schemas_transaction_schema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema"
     },
     {
       "relation": "imports",
@@ -4296,9 +4634,9 @@
       "source_file": "src/openapi/generate.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_generate",
-      "target": "schemas_transaction_schema_blockschema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_blockschema"
     },
     {
       "relation": "imports",
@@ -4307,9 +4645,9 @@
       "source_file": "src/openapi/generate.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "openapi_generate",
-      "target": "schemas_transaction_schema_transactionschema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transactionschema"
     },
     {
       "relation": "contains",
@@ -4317,9 +4655,9 @@
       "source_file": "src/routes/blockchain.routes.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "routes_blockchain_routes",
-      "target": "routes_blockchain_routes_router",
-      "confidence_score": 1.0
+      "target": "routes_blockchain_routes_router"
     },
     {
       "relation": "contains",
@@ -4327,9 +4665,9 @@
       "source_file": "src/schemas/transaction.schema.ts",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schemas_transaction_schema",
-      "target": "schemas_transaction_schema_blockschema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_blockschema"
     },
     {
       "relation": "contains",
@@ -4337,9 +4675,9 @@
       "source_file": "src/schemas/transaction.schema.ts",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schemas_transaction_schema",
-      "target": "schemas_transaction_schema_blocktype",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_blocktype"
     },
     {
       "relation": "contains",
@@ -4347,9 +4685,9 @@
       "source_file": "src/schemas/transaction.schema.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schemas_transaction_schema",
-      "target": "schemas_transaction_schema_transaction",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transaction"
     },
     {
       "relation": "contains",
@@ -4357,9 +4695,9 @@
       "source_file": "src/schemas/transaction.schema.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schemas_transaction_schema",
-      "target": "schemas_transaction_schema_transactionschema",
-      "confidence_score": 1.0
+      "target": "schemas_transaction_schema_transactionschema"
     },
     {
       "relation": "contains",
@@ -4367,8 +4705,18 @@
       "source_file": "src/server.ts",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_server",
-      "target": "src_server_app",
+      "target": "src_server_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/difficulty.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "unit_difficulty_test",
+      "target": "unit_difficulty_test_savedenv",
       "confidence_score": 1.0
     },
     {
@@ -4377,9 +4725,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_compileroptions",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions"
     },
     {
       "relation": "contains",
@@ -4387,9 +4735,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_exclude",
-      "confidence_score": 1.0
+      "target": "tsconfig_exclude"
     },
     {
       "relation": "contains",
@@ -4397,9 +4745,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_include",
-      "confidence_score": 1.0
+      "target": "tsconfig_include"
     },
     {
       "relation": "contains",
@@ -4407,9 +4755,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_allowsyntheticdefaultimports",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_allowsyntheticdefaultimports"
     },
     {
       "relation": "contains",
@@ -4417,9 +4765,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_esmoduleinterop",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_esmoduleinterop"
     },
     {
       "relation": "contains",
@@ -4427,9 +4775,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_forceconsistentcasinginfilenames",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_forceconsistentcasinginfilenames"
     },
     {
       "relation": "contains",
@@ -4437,9 +4785,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_module",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_module"
     },
     {
       "relation": "contains",
@@ -4447,9 +4795,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_moduleresolution",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_moduleresolution"
     },
     {
       "relation": "contains",
@@ -4457,9 +4805,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_nounusedlocals",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_nounusedlocals"
     },
     {
       "relation": "contains",
@@ -4467,9 +4815,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_nounusedparameters",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_nounusedparameters"
     },
     {
       "relation": "contains",
@@ -4477,9 +4825,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_outdir",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_outdir"
     },
     {
       "relation": "contains",
@@ -4487,9 +4835,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_rootdir",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_rootdir"
     },
     {
       "relation": "contains",
@@ -4497,9 +4845,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_skiplibcheck",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_skiplibcheck"
     },
     {
       "relation": "contains",
@@ -4507,9 +4855,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_sourcemap",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_sourcemap"
     },
     {
       "relation": "contains",
@@ -4517,9 +4865,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_strict",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_strict"
     },
     {
       "relation": "contains",
@@ -4527,9 +4875,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_target",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_target"
     },
     {
       "relation": "contains",
@@ -4537,8 +4885,208 @@
       "source_file": "tsconfig.json",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_types",
+      "target": "tsconfig_compileroptions_types"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "gap_analysis",
+      "target": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "gap_analysis",
+      "target": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "target": "gap_analysis_bottom_line",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "target": "gap_analysis_cannot_verify_from_here_submission_steps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "target": "gap_analysis_minor_code_quality",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "target": "gap_analysis_must_fix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "target": "gap_analysis_should_fix_vg_polish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "gap_analysis_gap_analysis_coffeechain_ledger",
+      "target": "gap_analysis_verified_status_tested_live",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L387",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_quick_reference_red_green_commit_pairs_for_task_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L370",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_task_11_final_verification_pass",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L325",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_10_add_a_chain_integrity_check_optional_real_blockchain_polish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_1_add_real_commit_links_to_the_readme_must_do_graded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_2_test_that_invalid_transactions_get_rejected_must_do_vg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_3_serve_the_endpoints_at_the_spec_paths_recommended",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_4_fill_in_env_example_easy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_5_add_a_unit_test_for_getdifficulty_vg_polish",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L234",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_6_fix_the_roadmap_progress_tracker_cosmetic_but_shows_care",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_7_remove_the_unused_dependency_optional_tidy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L268",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_8_type_the_hash_function_properly_optional_tidy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "GAP_ANALYSIS.md",
+      "source_location": "L288",
+      "weight": 1.0,
+      "source": "gap_analysis_fix_it_checklist_for_a_junior_dev",
+      "target": "gap_analysis_x_task_9_simplify_double_block_construction_in_mining_optional_tidy",
       "confidence_score": 1.0
     },
     {
@@ -4547,9 +5095,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme",
-      "target": "readme_coffeechain_ledger_api",
-      "confidence_score": 1.0
+      "target": "readme_coffeechain_ledger_api"
     },
     {
       "relation": "contains",
@@ -4557,9 +5105,9 @@
       "source_file": "README.md",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_coffeechain_ledger_api",
-      "target": "readme_architecture_tech_stack",
-      "confidence_score": 1.0
+      "target": "readme_architecture_tech_stack"
     },
     {
       "relation": "contains",
@@ -4567,9 +5115,9 @@
       "source_file": "README.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_coffeechain_ledger_api",
-      "target": "readme_getting_started",
-      "confidence_score": 1.0
+      "target": "readme_getting_started"
     },
     {
       "relation": "contains",
@@ -4577,9 +5125,9 @@
       "source_file": "README.md",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_coffeechain_ledger_api",
-      "target": "readme_overview",
-      "confidence_score": 1.0
+      "target": "readme_overview"
     },
     {
       "relation": "contains",
@@ -4587,9 +5135,9 @@
       "source_file": "README.md",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_coffeechain_ledger_api",
-      "target": "readme_rest_api_endpoints",
-      "confidence_score": 1.0
+      "target": "readme_rest_api_endpoints"
     },
     {
       "relation": "contains",
@@ -4597,9 +5145,9 @@
       "source_file": "README.md",
       "source_location": "L119",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_coffeechain_ledger_api",
-      "target": "readme_tdd_commit_history_red_green_proof",
-      "confidence_score": 1.0
+      "target": "readme_tdd_commit_history_red_green_proof"
     },
     {
       "relation": "contains",
@@ -4607,9 +5155,9 @@
       "source_file": "README.md",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_coffeechain_ledger_api",
-      "target": "readme_testing_code_coverage",
-      "confidence_score": 1.0
+      "target": "readme_testing_code_coverage"
     },
     {
       "relation": "contains",
@@ -4617,9 +5165,9 @@
       "source_file": "README.md",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_getting_started",
-      "target": "readme_1_installation",
-      "confidence_score": 1.0
+      "target": "readme_1_installation"
     },
     {
       "relation": "contains",
@@ -4627,9 +5175,9 @@
       "source_file": "README.md",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_getting_started",
-      "target": "readme_2_environment_variables",
-      "confidence_score": 1.0
+      "target": "readme_2_environment_variables"
     },
     {
       "relation": "contains",
@@ -4637,9 +5185,9 @@
       "source_file": "README.md",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_getting_started",
-      "target": "readme_3_running_the_server",
-      "confidence_score": 1.0
+      "target": "readme_3_running_the_server"
     },
     {
       "relation": "contains",
@@ -4647,9 +5195,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L296",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_definition_of_done",
-      "confidence_score": 1.0
+      "target": "roadmap_definition_of_done"
     },
     {
       "relation": "contains",
@@ -4657,9 +5205,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L243",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_final_checklist",
-      "confidence_score": 1.0
+      "target": "roadmap_final_checklist"
     },
     {
       "relation": "contains",
@@ -4667,9 +5215,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L214",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_10_coverage",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_10_coverage"
     },
     {
       "relation": "contains",
@@ -4677,9 +5225,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L230",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_11_documentation",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_11_documentation"
     },
     {
       "relation": "contains",
@@ -4687,9 +5235,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_1_project_setup",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_1_project_setup"
     },
     {
       "relation": "contains",
@@ -4697,9 +5245,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_2_blockchain_models",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_2_blockchain_models"
     },
     {
       "relation": "contains",
@@ -4707,9 +5255,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_3_sha_256_hashing_tdd",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_3_sha_256_hashing_tdd"
     },
     {
       "relation": "contains",
@@ -4717,9 +5265,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_4_proof_of_work_tdd",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_4_proof_of_work_tdd"
     },
     {
       "relation": "contains",
@@ -4727,9 +5275,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_5_blockchain_logic",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_5_blockchain_logic"
     },
     {
       "relation": "contains",
@@ -4737,9 +5285,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L130",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_6_rest_api",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_6_rest_api"
     },
     {
       "relation": "contains",
@@ -4747,9 +5295,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L153",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_7_validation_middleware_vg",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_7_validation_middleware_vg"
     },
     {
       "relation": "contains",
@@ -4757,9 +5305,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L176",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_8_integration_tests",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_8_integration_tests"
     },
     {
       "relation": "contains",
@@ -4767,9 +5315,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L191",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_milestone_9_environment_configuration_vg",
-      "confidence_score": 1.0
+      "target": "roadmap_milestone_9_environment_configuration_vg"
     },
     {
       "relation": "contains",
@@ -4777,9 +5325,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L277",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_progress_tracker",
-      "confidence_score": 1.0
+      "target": "roadmap_progress_tracker"
     },
     {
       "relation": "contains",
@@ -4787,9 +5335,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_project_goal",
-      "confidence_score": 1.0
+      "target": "roadmap_project_goal"
     },
     {
       "relation": "contains",
@@ -4797,9 +5345,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap",
-      "target": "roadmap_roadmap",
-      "confidence_score": 1.0
+      "target": "roadmap_roadmap"
     },
     {
       "relation": "contains",
@@ -4807,9 +5355,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_1_project_setup",
-      "target": "roadmap_goals",
-      "confidence_score": 1.0
+      "target": "roadmap_goals"
     },
     {
       "relation": "contains",
@@ -4817,9 +5365,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_goals",
-      "target": "roadmap_deliverables",
-      "confidence_score": 1.0
+      "target": "roadmap_deliverables"
     },
     {
       "relation": "contains",
@@ -4827,9 +5375,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_2_blockchain_models",
-      "target": "roadmap_goals_43",
-      "confidence_score": 1.0
+      "target": "roadmap_goals_43"
     },
     {
       "relation": "contains",
@@ -4837,9 +5385,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_goals_43",
-      "target": "roadmap_deliverables_55",
-      "confidence_score": 1.0
+      "target": "roadmap_deliverables_55"
     },
     {
       "relation": "contains",
@@ -4847,9 +5395,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_goals_43",
-      "target": "roadmap_tasks",
-      "confidence_score": 1.0
+      "target": "roadmap_tasks"
     },
     {
       "relation": "contains",
@@ -4857,9 +5405,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_3_sha_256_hashing_tdd",
-      "target": "roadmap_tests_first",
-      "confidence_score": 1.0
+      "target": "roadmap_tests_first"
     },
     {
       "relation": "contains",
@@ -4867,9 +5415,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_tests_first",
-      "target": "roadmap_implementation",
-      "confidence_score": 1.0
+      "target": "roadmap_implementation"
     },
     {
       "relation": "contains",
@@ -4877,9 +5425,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_tests_first",
-      "target": "roadmap_unit_tests",
-      "confidence_score": 1.0
+      "target": "roadmap_unit_tests"
     },
     {
       "relation": "contains",
@@ -4887,9 +5435,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_4_proof_of_work_tdd",
-      "target": "roadmap_tests_first_87",
-      "confidence_score": 1.0
+      "target": "roadmap_tests_first_87"
     },
     {
       "relation": "contains",
@@ -4897,9 +5445,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L106",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_tests_first_87",
-      "target": "roadmap_deliverables_106",
-      "confidence_score": 1.0
+      "target": "roadmap_deliverables_106"
     },
     {
       "relation": "contains",
@@ -4907,9 +5455,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_tests_first_87",
-      "target": "roadmap_implementation_98",
-      "confidence_score": 1.0
+      "target": "roadmap_implementation_98"
     },
     {
       "relation": "contains",
@@ -4917,9 +5465,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L91",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_tests_first_87",
-      "target": "roadmap_unit_tests_91",
-      "confidence_score": 1.0
+      "target": "roadmap_unit_tests_91"
     },
     {
       "relation": "contains",
@@ -4927,9 +5475,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L115",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_5_blockchain_logic",
-      "target": "roadmap_goals_115",
-      "confidence_score": 1.0
+      "target": "roadmap_goals_115"
     },
     {
       "relation": "contains",
@@ -4937,9 +5485,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L119",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_goals_115",
-      "target": "roadmap_tasks_119",
-      "confidence_score": 1.0
+      "target": "roadmap_tasks_119"
     },
     {
       "relation": "contains",
@@ -4947,9 +5495,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L132",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_6_rest_api",
-      "target": "roadmap_get_blockchain",
-      "confidence_score": 1.0
+      "target": "roadmap_get_blockchain"
     },
     {
       "relation": "contains",
@@ -4957,9 +5505,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L145",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_6_rest_api",
-      "target": "roadmap_post_mine",
-      "confidence_score": 1.0
+      "target": "roadmap_post_mine"
     },
     {
       "relation": "contains",
@@ -4967,9 +5515,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L138",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_6_rest_api",
-      "target": "roadmap_post_transactions",
-      "confidence_score": 1.0
+      "target": "roadmap_post_transactions"
     },
     {
       "relation": "contains",
@@ -4977,9 +5525,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L155",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_7_validation_middleware_vg",
-      "target": "roadmap_goals_155",
-      "confidence_score": 1.0
+      "target": "roadmap_goals_155"
     },
     {
       "relation": "contains",
@@ -4987,9 +5535,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L159",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_goals_155",
-      "target": "roadmap_validate",
-      "confidence_score": 1.0
+      "target": "roadmap_validate"
     },
     {
       "relation": "contains",
@@ -4997,9 +5545,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L180",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_8_integration_tests",
-      "target": "roadmap_test_cases",
-      "confidence_score": 1.0
+      "target": "roadmap_test_cases"
     },
     {
       "relation": "contains",
@@ -5007,9 +5555,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L193",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_9_environment_configuration_vg",
-      "target": "roadmap_development",
-      "confidence_score": 1.0
+      "target": "roadmap_development"
     },
     {
       "relation": "contains",
@@ -5017,9 +5565,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L200",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_9_environment_configuration_vg",
-      "target": "roadmap_testing",
-      "confidence_score": 1.0
+      "target": "roadmap_testing"
     },
     {
       "relation": "contains",
@@ -5027,9 +5575,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L207",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_testing",
-      "target": "roadmap_goals_207",
-      "confidence_score": 1.0
+      "target": "roadmap_goals_207"
     },
     {
       "relation": "contains",
@@ -5037,9 +5585,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L216",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_10_coverage",
-      "target": "roadmap_goals_216",
-      "confidence_score": 1.0
+      "target": "roadmap_goals_216"
     },
     {
       "relation": "contains",
@@ -5047,9 +5595,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L232",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_milestone_11_documentation",
-      "target": "roadmap_readme",
-      "confidence_score": 1.0
+      "target": "roadmap_readme"
     },
     {
       "relation": "contains",
@@ -5057,9 +5605,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L245",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_final_checklist",
-      "target": "roadmap_core_requirements",
-      "confidence_score": 1.0
+      "target": "roadmap_core_requirements"
     },
     {
       "relation": "contains",
@@ -5067,9 +5615,9 @@
       "source_file": "Roadmap.md",
       "source_location": "L258",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_final_checklist",
-      "target": "roadmap_testing_258",
-      "confidence_score": 1.0
+      "target": "roadmap_testing_258"
     },
     {
       "relation": "contains",
@@ -5077,11 +5625,11 @@
       "source_file": "Roadmap.md",
       "source_location": "L267",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "roadmap_final_checklist",
-      "target": "roadmap_vg_requirements",
-      "confidence_score": 1.0
+      "target": "roadmap_vg_requirements"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "5cc20d053435425957a78a636d285e0263c8a395"
+  "built_at_commit": "ada5fc088306449e5991a1f81133742d0b0aa37b"
 }
