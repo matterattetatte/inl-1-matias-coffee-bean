@@ -26,6 +26,31 @@ In the global coffee trade, independent farmers, roasters, and cafes often strug
 - **Validation:** Zod schemas & custom validation middleware
 - **Testing:** Vitest & Supertest (Unit & Integration tests)
 - **Documentation:** OpenAPI 3.0 / Scalar API Reference UI
+- **Codebase map:** graphify knowledge graph (see [Knowledge Graph](#-codebase-knowledge-graph-graphify))
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── api/index.ts                  # Shared Blockchain instance + reset factory
+├── app.ts                        # Express app factory (middleware, docs, routes)
+├── blockchain/
+│   ├── Block.ts                  # Block model + SHA-256 hash computation
+│   ├── Blockchain.ts             # Chain, pending pool, mining, integrity check
+│   ├── hash.ts                   # SHA-256 hashing via Node crypto
+│   └── mining.ts                 # Proof-of-Work nonce loop
+├── config/difficulty.ts          # Difficulty from env (1 in test, 2/3 in prod)
+├── middleware/validate.ts        # Zod validation middleware
+├── openapi/generate.ts           # OpenAPI spec generator
+├── routes/blockchain.routes.ts   # GET /blockchain, POST /transactions, POST /mine
+├── schemas/transaction.schema.ts # Zod Transaction schema
+└── server.ts                     # Entry point
+tests/
+├── integration/api.test.ts       # Supertest integration + E2E workflow
+└── unit/                         # hash, mining, blockchain, difficulty tests
+```
 
 ---
 
@@ -39,7 +64,6 @@ Clone the repository and install dependencies:
 git clone <repository-url>
 cd inl-1-matias-coffee-bean
 npm install
-
 ```
 
 ### 2. Environment Variables
@@ -51,7 +75,6 @@ PORT=3000
 HOST=0.0.0.0
 NODE_ENV=development
 DIFFICULTY=2
-
 ```
 
 > **VG Feature:** When `NODE_ENV=test`, the difficulty automatically scales down to `1` for instant test execution without timeouts, while production environments enforce secure higher difficulty levels.
@@ -61,18 +84,13 @@ DIFFICULTY=2
 * **Development Mode (with live reload):**
 ```bash
 npm run dev
-
 ```
-
 
 * **Build & Production Mode:**
 ```bash
 npm run build
 npm start
-
 ```
-
-
 
 ---
 
@@ -83,24 +101,17 @@ We strictly adhere to **Test-Driven Development (TDD)** principles (Red $\righta
 * Run all unit and integration tests:
 ```bash
 npm test
-
 ```
-
 
 * Run tests in watch mode:
 ```bash
 npm run test:watch
-
 ```
-
 
 * Generate code coverage report (targeting $\ge 80\%$):
 ```bash
 npm run coverage
-
 ```
-
-
 
 ---
 
@@ -113,6 +124,18 @@ npm run coverage
 | **POST** | `/mine` | Mines pending transactions into a new block using Proof-of-Work and appends it. |
 | **GET** | `/openapi.json` | Serves the raw OpenAPI 3.0 specification. |
 | **GET** | `/reference` | Interactive Scalar API Reference documentation UI. |
+
+---
+
+## 🗺️ Codebase Knowledge Graph (graphify)
+
+This repo ships with a [graphify](https://github.com/safishamsi/graphify) knowledge graph — a map of the whole codebase (**256 nodes · 300 edges · 15 communities**, no import cycles) so you can explore it without reading every file.
+
+- `graphify-out/graph.html` — interactive, clickable graph
+- `graphify-out/GRAPH_REPORT.md` — plain-language audit report (god nodes, communities, surprises)
+- `graphify-out/graph.json` — raw graph data
+
+It surfaces the core abstractions (`Block`, `Blockchain`, `Transaction`, `mineBlock()`) at a glance, and every edge is marked `EXTRACTED`/`INFERRED`/`AMBIGUOUS` — nothing is invented. Regenerate after code changes with `graphify update .`.
 
 ---
 

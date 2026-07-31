@@ -1,16 +1,16 @@
-# Graph Report - inl-1-matias-coffee-bean  (2026-07-30)
+# Graph Report - inl-1-matias-coffee-bean  (2026-07-31)
 
 ## Corpus Check
-- 23 files · ~4,244 words
+- 25 files · ~6,851 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 232 nodes · 270 edges · 15 communities
+- 256 nodes · 300 edges · 15 communities
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5cc20d05`
+- Built from commit: `ada5fc08`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -31,25 +31,27 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `compilerOptions` - 15 edges
-2. `scripts` - 11 edges
-3. `Block` - 11 edges
-4. `Blockchain` - 10 edges
-5. `☕ CoffeeChain Ledger API` - 7 edges
-6. `Transaction` - 6 edges
-7. `weightKg` - 5 edges
-8. `responses` - 5 edges
-9. `calculateHash()` - 5 edges
-10. `mineBlock()` - 5 edges
+2. `🛠️ Fix-It Checklist for a Junior Dev` - 13 edges
+3. `scripts` - 11 edges
+4. `Block` - 11 edges
+5. `Blockchain` - 11 edges
+6. `Transaction` - 8 edges
+7. `calculateHash()` - 7 edges
+8. `Gap Analysis — CoffeeChain Ledger` - 7 edges
+9. `☕ CoffeeChain Ledger API` - 7 edges
+10. `mineBlock()` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `BlockCandidate` --references--> `Transaction`  [EXTRACTED]
+  src/blockchain/mining.ts → src/schemas/transaction.schema.ts
 - `createApp()` --calls--> `resetBlockchain()`  [EXTRACTED]
   src/app.ts → src/api/index.ts
 - `Blockchain` --references--> `Block`  [EXTRACTED]
   src/blockchain/Blockchain.ts → src/blockchain/Block.ts
 - `Blockchain` --references--> `Transaction`  [EXTRACTED]
   src/blockchain/Blockchain.ts → src/schemas/transaction.schema.ts
-- `mineBlock()` --calls--> `getDifficulty()`  [EXTRACTED]
-  src/blockchain/mining.ts → src/config/difficulty.ts
+- `mineBlock()` --calls--> `calculateHash()`  [EXTRACTED]
+  src/blockchain/mining.ts → src/blockchain/hash.ts
 
 ## Import Cycles
 - None detected.
@@ -57,16 +59,16 @@
 ## Communities (15 total, 0 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.05
-Nodes (40): Core Requirements, 🎯 Definition of Done, Deliverables, Deliverables, Deliverables, 🎓 Final Checklist, GET `/blockchain`, Goals (+32 more)
+Cohesion: 0.04
+Nodes (44): Core Requirements, 🎯 Definition of Done, Deliverables, Deliverables, Deliverables, Development, 🎓 Final Checklist, GET `/blockchain` (+36 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.11
-Nodes (23): content, description, content, description, description, get, post, post (+15 more)
+Nodes (23): content, description, content, description, description, schema, get, application/json (+15 more)
 
 ### Community 2 - "Community 2"
-Cohesion: 0.22
-Nodes (6): Block, Blockchain, calculateHash(), mineBlock(), getDifficulty(), Transaction
+Cohesion: 0.19
+Nodes (8): Block, Blockchain, calculateHash(), BlockCandidate, mineBlock(), getDifficulty(), Transaction, savedEnv
 
 ### Community 3 - "Community 3"
 Cohesion: 0.10
@@ -86,7 +88,7 @@ Nodes (17): compilerOptions, allowSyntheticDefaultImports, esModuleInterop, forc
 
 ### Community 7 - "Community 7"
 Cohesion: 0.12
-Nodes (16): author, dependencies, @asteasolutions/zod-to-openapi, cors, dotenv, express, @scalar/express-api-reference, swagger-ui-express (+8 more)
+Nodes (15): author, dependencies, @asteasolutions/zod-to-openapi, cors, dotenv, express, @scalar/express-api-reference, zod (+7 more)
 
 ### Community 8 - "Community 8"
 Cohesion: 0.15
@@ -105,24 +107,24 @@ Cohesion: 0.20
 Nodes (10): devDependencies, supertest, tsx, @types/cors, @types/express, @types/node, @types/supertest, typescript (+2 more)
 
 ### Community 12 - "Community 12"
-Cohesion: 0.50
-Nodes (4): Development, Goals, ⚙️ Milestone 9 — Environment Configuration (VG), Testing
+Cohesion: 0.10
+Nodes (20): Bottom line, ❓ Cannot verify from here (submission steps), 🛠️ Fix-It Checklist for a Junior Dev, Gap Analysis — CoffeeChain Ledger, 🟢 Minor / code quality, 🔴 Must fix, Quick reference — red→green commit pairs (for Task 1), 🟡 Should fix (VG polish) (+12 more)
 
 ## Knowledge Gaps
-- **129 isolated node(s):** `openapi`, `title`, `version`, `description`, `servers` (+124 more)
+- **147 isolated node(s):** `openapi`, `title`, `version`, `description`, `servers` (+142 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `schemas` connect `Community 8` to `Community 3`?**
-  _High betweenness centrality (0.071) - this node is a cross-community bridge._
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **Why does `properties` connect `Community 5` to `Community 8`?**
-  _High betweenness centrality (0.046) - this node is a cross-community bridge._
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **What connects `openapi`, `title`, `version` to the rest of the system?**
-  _129 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _147 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.04878048780487805 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.044444444444444446 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
   _Cohesion score 0.1067193675889328 - nodes in this community are weakly interconnected._
 - **Should `Community 3` be split into smaller, more focused modules?**
