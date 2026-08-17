@@ -11,7 +11,7 @@ Information
     Inlämning:
         Commit:a och pusha koden till ditt repo på GitHub. Verifiera att det du har på datorn även syns på GitHub.
         Se till att repot är publikt och/eller bjud in användaren postmodernistx som en "collaborator" till repot.
-        Klistra in länken till repot på itslearning i inlämningsboxen.
+        Klistra in länken till repot på itslearning i inlämningsboxen, samt zippa & ladda upp koden (du får hemskt gärna exkludera node_modules-mappen)
 
 Uppgiftsbeskrivning
 
