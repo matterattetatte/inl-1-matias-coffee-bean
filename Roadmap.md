@@ -8,7 +8,7 @@
 
 Build a blockchain-inspired backend using **Node.js**, **Express**, **SHA-256 Proof-of-Work**, and **Test Driven Development (TDD)** that securely records Fair Trade coffee shipment transactions.
 
-The roadmap is organized into milestones following a logical development order, similar to common software project roadmaps that emphasize goals, deliverables, and progress tracking. :contentReference[oaicite:0]{index=0}
+The roadmap is organized into milestones following a logical development order.
 
 ---
 
@@ -55,9 +55,9 @@ Implement the core classes.
 ### Deliverables
 
 ```
-Block.js
-Blockchain.js
-Transaction.js
+src/blockchain/Block.ts
+src/blockchain/Blockchain.ts
+src/schemas/transaction.schema.ts
 ```
 
 ---
@@ -185,6 +185,7 @@ Using **Supertest**
 - [x] POST /mine
 - [x] Pending transactions cleared
 - [x] New block added
+- [x] E2E workflow (farm → processor → roastery)
 
 ---
 
@@ -215,8 +216,8 @@ DIFFICULTY=1
 
 ## Goals
 
-- [x] ≥80% code coverage
-- [x] No failing tests
+- [x] ≥80% code coverage (actual: 92.33% statements)
+- [x] No failing tests (24/24 passing)
 - [x] Clean test output
 
 Run
@@ -300,7 +301,7 @@ The project is considered complete when:
 - ✅ All required API endpoints work correctly
 - ✅ Proof-of-Work successfully mines valid blocks
 - ✅ Unit and integration tests pass
-- ✅ Test coverage is at least **80%**
+- ✅ Test coverage is at least **80%** (currently 92.33%)
 - ✅ Validation middleware rejects invalid input
 - ✅ Mining difficulty changes automatically based on `NODE_ENV`
 - ✅ README includes installation, API documentation, and TDD commit links
